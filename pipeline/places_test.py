@@ -222,6 +222,37 @@ class PlaceTest(unittest.TestCase):
             places.region_name({"name_en": "沖縄県", "name": "沖縄県"})
         )
 
+    def test_a_region_natural_earth_misnames_in_english_is_corrected(self):
+        # Natural Earth's English name for FR-64 is "Pyrenees-Atlantics"
+        # (issue submersion-app/submersion#5158).
+        basque_coast = _square(43, -2, 44, -1, name_en="Pyrenees-Atlantics",
+                               name="Pyrénées-Atlantiques", iso_a2="FR",
+                               iso_3166_2="FR-64")
+        self.assertEqual(places.region_name(basque_coast["properties"]),
+                         "Pyrénées-Atlantiques")
+        index = places.Places(
+            places.UnitIndex([_FRANCE, _unit(43, -2, 44, 0, "FR", "France")]),
+            places.UnitIndex([basque_coast]), places.UnitIndex([]),
+            known_names=_KNOWN, preferred_names={},
+        )
+        self.assertEqual(index.place(43.43, -1.61).region,
+                         "Pyrénées-Atlantiques")
+
+    def test_every_region_override_is_a_latin_name(self):
+        for code, name in places.REGION_NAME_OVERRIDES.items():
+            self.assertRegex(code, r"^[A-Z]{2}-[A-Z0-9]+$")
+            self.assertEqual(name, name.strip())
+            self.assertEqual(
+                places.region_name({"name_en": "x", "iso_3166_2": code}), name
+            )
+
+    def test_a_region_without_an_override_keeps_its_english_name(self):
+        self.assertEqual(
+            places.region_name({"name_en": "Bavaria", "name": "Bayern",
+                                "iso_3166_2": "DE-BY"}),
+            "Bavaria",
+        )
+
     def test_an_island_comes_from_the_subdivision_code(self):
         units = [_unit(12, -69, 13, -68, "BQ", "Netherlands",
                        subunit="Caribbean Netherlands")]

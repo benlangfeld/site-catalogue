@@ -65,6 +65,21 @@ DRY_LAND_KM = 5.0
 # names (ISO writes these BQ-BO, BQ-SA, BQ-SE).
 _NE_ISLAND_CODES = {"NL-BQ1": "BQ-BO", "NL-BQ2": "BQ-SA", "NL-BQ3": "BQ-SE"}
 
+# First-level units whose Natural Earth English name is wrong, by their
+# `iso_3166_2`, with the name the catalogue writes instead. Only names that
+# are mistranslated, misspelt, cut short or belong to another unit: an
+# English exonym (Bavaria for Bayern) is the catalogue's choice and stays.
+REGION_NAME_OVERRIDES = {
+    # "Pyrenees-Atlantics" (submersion-app/submersion#5158).
+    "FR-64": "Pyrénées-Atlantiques",
+    # "Archipelago of Saint Andréws".
+    "CO-SAP": "San Andrés and Providencia",
+    # "Plzeň-", cut short.
+    "CZ-PL": "Plzeň",
+    # "comarca Ngäbe-Buglé", a neighbouring unit's name.
+    "PA-1": "Bocas del Toro",
+}
+
 # Units Natural Earth gives no ISO code, by their `SU_A3`, where ISO 3166
 # files them under a state other than the one Natural Earth draws them in.
 UNIT_CODE_OVERRIDES = {
@@ -235,9 +250,13 @@ def _is_latin(text: str) -> bool:
 
 def region_name(properties: dict | None) -> str | None:
     """A first-level unit's English name, or None when Natural Earth has it
-    only in a script most divers cannot read."""
+    only in a script most divers cannot read. A unit in
+    `REGION_NAME_OVERRIDES` takes the name given there."""
     if not properties:
         return None
+    override = REGION_NAME_OVERRIDES.get(str(properties.get("iso_3166_2") or ""))
+    if override:
+        return override
     for key in ("name_en", "name"):
         value = (properties.get(key) or "").strip()
         if value and _is_latin(value):
