@@ -1,0 +1,22 @@
+{
+  "auto": [
+    "research_hn_big_bight",
+    "research_hn_garden_of_eden",
+    "research_hn_lime_key_wall",
+    "research_hn_neverstain_bight"
+  ],
+  "queue": [
+    "research_hn_andys_wall",
+    "research_hn_punchers_paradise",
+    "research_hn_key_hole",
+    "research_hn_cemetery_wall_punta_gorda",
+    "research_hn_wrasse_hole"
+  ],
+  "waiting": [],
+  "audit": [
+    "research_hn_big_bight",
+    "research_hn_garden_of_eden",
+    "research_hn_lime_key_wall",
+    "research_hn_neverstain_bight"
+  ]
+}

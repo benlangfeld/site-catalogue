@@ -187,6 +187,22 @@
     "fortmorgancay.com": {
       "kind": "other",
       "reason": "Fort Morgan Cay, an island rental in Port Royal bay that books east-end dives; terms: none found; maintainer ruling 2026-12-11"
+    },
+    "subwaywatersports.com": {
+      "kind": "operator",
+      "reason": "Subway Watersports, the Turquoise Bay dive shop on the north-east shore; its own site list, read through an archive copy, with text credited to a Roatan dive guide author; terms: bare all-rights-reserved footer; carries the same text as turquoisebayresort.com, never confirms it; maintainer ruling 2026-12-12"
+    },
+    "turquoisebayresort.com": {
+      "kind": "operator",
+      "reason": "Turquoise Bay Resort, home of Subway Watersports; its site list, read through an archive copy, repeats Subway's text, so it never confirms subwaywatersports.com; terms: bare all-rights-reserved footer; maintainer ruling 2026-12-12"
+    },
+    "payabay.com": {
+      "kind": "operator",
+      "reason": "Paya Bay Beach and Dive Resort on the east end; its own site list, read through an archive copy; terms: bare all-rights-reserved footer; maintainer ruling 2026-12-12"
+    },
+    "bibr.com": {
+      "kind": "operator",
+      "reason": "Bay Islands Beach Resort in Sandy Bay; its own dive page, read through an archive copy; terms: none found in the archive copy; maintainer ruling 2026-12-12"
     }
   },
   "cite_only": {

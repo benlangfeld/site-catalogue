@@ -11219,6 +11219,640 @@
         "agrees": true,
         "facts": "91b967ec3c25a0ad917250e8034da9612ffd967961bdfc8933a735f469956079"
       }
+    },
+    {
+      "id": "research_hn_andys_wall",
+      "name": "Andy's Wall",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-12"
+          },
+          {
+            "url": "http://subwaywatersports.com/scuba-diving/dive-sites/",
+            "read": "2026-12-12",
+            "archive": "https://web.archive.org/web/20151103103731/http://subwaywatersports.com/scuba-diving/dive-sites/"
+          },
+          {
+            "url": "http://www.turquoisebayresort.com/diving/dive-sites/",
+            "read": "2026-12-12",
+            "archive": "https://web.archive.org/web/20151129215653/http://www.turquoisebayresort.com/diving/dive-sites/"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.401319,
+        "lon": -86.426954,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-12",
+            "lat": 16.401319,
+            "lon": -86.426954,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this Milton Bight mooring, about 240 m from Sea Star Channel. The archived site lists of Subway Watersports and Turquoise Bay Resort, which share one text, describe Andy's Wall among their north-east sites.",
+      "review": {
+        "state": "approved",
+        "date": "2026-12-12",
+        "by": "maintainer"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": [
+            "way/513638008"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-12",
+        "agrees": true,
+        "facts": "57b3e6e349a907e868be6dc14701cca0c9e591712a7b43f898d6a594b8060759"
+      }
+    },
+    {
+      "id": "research_hn_big_bight",
+      "name": "Big Bight",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-12"
+          },
+          {
+            "url": "http://subwaywatersports.com/scuba-diving/dive-sites/",
+            "read": "2026-12-12",
+            "archive": "https://web.archive.org/web/20151103103731/http://subwaywatersports.com/scuba-diving/dive-sites/"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.3922701,
+        "lon": -86.4529598,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-12",
+            "lat": 16.3922701,
+            "lon": -86.4529598,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this north-east mooring near the golf course. Subway Watersports' archived site list describes Big Bight as a wall dive west of its mooring.",
+      "review": {
+        "state": "approved",
+        "date": "2026-12-12",
+        "by": "auto"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": [
+            "way/513403402"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-12",
+        "agrees": true,
+        "facts": "fd4cf4d82384566fbaab1f61defa118ec9c0655afd4b5bcc59e17b4c3361b32a"
+      }
+    },
+    {
+      "id": "research_hn_garden_of_eden",
+      "name": "Garden of Eden",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-12"
+          },
+          {
+            "url": "http://subwaywatersports.com/scuba-diving/dive-sites/",
+            "read": "2026-12-12",
+            "archive": "https://web.archive.org/web/20151103103731/http://subwaywatersports.com/scuba-diving/dive-sites/"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.3943521,
+        "lon": -86.4485973,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-12",
+            "lat": 16.3943521,
+            "lon": -86.4485973,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this north-east mooring near the golf course, about 500 m east of Big Bight. Subway Watersports' archived list pairs Garden of Eden with Rock Star in the north-east. Roatan Dive Center's Garden of Eden is a different site at Dixon Cove on the south shore.",
+      "review": {
+        "state": "approved",
+        "date": "2026-12-12",
+        "by": "auto"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": [
+            "way/513638006"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-12",
+        "agrees": true,
+        "facts": "134879e74770c4dcadc7b71724646ffe23683256a598cceb5d21a8e6a39f8e7d"
+      }
+    },
+    {
+      "id": "research_hn_key_hole",
+      "name": "Key Hole",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-12"
+          },
+          {
+            "url": "http://subwaywatersports.com/scuba-diving/dive-sites/",
+            "read": "2026-12-12",
+            "archive": "https://web.archive.org/web/20151103103731/http://subwaywatersports.com/scuba-diving/dive-sites/"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.3692854,
+        "lon": -86.5026757,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-12",
+            "lat": 16.3692854,
+            "lon": -86.5026757,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this north-shore mooring KEY H0LE. Subway Watersports' archived list describes Key Hole, also called Gully Galore, as a lagoon channel cut into the reef. Key Hole Bay on the south shore is a different place. A directory places a Palmetto Keyhole west of Sandy Bay, while this pin lies east of it at Mud Hole, and Subway's page does not say which side its Keyhole is on, so this one needs a close look.",
+      "review": {
+        "state": "approved",
+        "date": "2026-12-12",
+        "by": "maintainer"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": [
+            "way/513403402"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-12",
+        "agrees": true,
+        "facts": "dfee385d4131aa657af0443d430f7bb125d73a7f601ab9fb24491375325fcf59"
+      }
+    },
+    {
+      "id": "research_hn_cemetery_wall_punta_gorda",
+      "name": "Cemetery Wall (Punta Gorda)",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-12"
+          },
+          {
+            "url": "http://subwaywatersports.com/scuba-diving/dive-sites/",
+            "read": "2026-12-12",
+            "archive": "https://web.archive.org/web/20151103103731/http://subwaywatersports.com/scuba-diving/dive-sites/"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.4180458,
+        "lon": -86.3830755,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-12",
+            "lat": 16.4180458,
+            "lon": -86.3830755,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this Polytilly mooring CEMETERY. Subway Watersports' archived list names Cemetery Wall, also called Yubu, after the Punta Gorda cemetery above it on the north-east shore. A different Cemetery Wall lies on the south coast near Brick Bay.",
+      "review": {
+        "state": "approved",
+        "date": "2026-12-12",
+        "by": "maintainer"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": [
+            "way/20718301"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-12",
+        "agrees": true,
+        "facts": "422d0d2aec137b0c25e6cfd9cf9fdea2c004a09a5edbbcfc65cd67d9b167fc36"
+      }
+    },
+    {
+      "id": "research_hn_lime_key_wall",
+      "name": "Lime Key Wall",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-12"
+          },
+          {
+            "url": "http://www.payabay.com/scuba_diving/dive_sites/",
+            "read": "2026-12-12",
+            "archive": "https://web.archive.org/web/20060428014903/http://www.payabay.com/scuba_diving/dive_sites/"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.39603,
+        "lon": -86.3088,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-12",
+            "lat": 16.39603,
+            "lon": -86.3088,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this Port Royal mooring. Paya Bay's archived site list names Lime Key Wall among the east-end sites its boats visit.",
+      "review": {
+        "state": "approved",
+        "date": "2026-12-12",
+        "by": "auto"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": [
+            "way/20718985"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-12",
+        "agrees": true,
+        "facts": "3ca715437377c6339090aae0df202d3c010f00170ccc96035dc6f52eefa80679"
+      }
+    },
+    {
+      "id": "research_hn_neverstain_bight",
+      "name": "Neverstain Bight",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-12"
+          },
+          {
+            "url": "https://www.cocoviewresort.com/diving/divesites/",
+            "read": "2026-12-12"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.3653127,
+        "lon": -86.40216,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-12",
+            "lat": 16.3653127,
+            "lon": -86.40216,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this south-shore mooring NEVERSTAIN, near Half Moon Bay. CoCo View lists Neverstain Bight as a shallow snorkelling site with a wall top.",
+      "review": {
+        "state": "approved",
+        "date": "2026-12-12",
+        "by": "auto"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": [
+            "way/513403394"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-12",
+        "agrees": true,
+        "facts": "f51cd95233ba367c5e3e521c81701fe50764a1e7e23739926d95fbbc3ee23a9f"
+      }
+    },
+    {
+      "id": "research_hn_wrasse_hole",
+      "name": "Wrasse Hole",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-12"
+          },
+          {
+            "url": "http://www.bibr.com/Dive.htm",
+            "read": "2026-12-12",
+            "archive": "https://web.archive.org/web/20020608171309/http://www.bibr.com/Dive.htm"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.3405283,
+        "lon": -86.5618628,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-12",
+            "lat": 16.3405283,
+            "lon": -86.5618628,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this Sandy Bay mooring WRASSE H0LE, about 300 m from Spooky Channel. Bay Islands Beach Resort's archived dive page names Wrasse Hole among sites east of the resort that its staff nicknamed. An old diver guide gives Wrasse Hole as an earlier name for Spooky Channel, so this one needs a close look.",
+      "review": {
+        "state": "approved",
+        "date": "2026-12-12",
+        "by": "maintainer"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": [
+            "way/513403405"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-12",
+        "agrees": true,
+        "facts": "19b3b63fbd290ffed541d0168ee5cc01769912580fa3e3369589da84aed772fc"
+      }
+    },
+    {
+      "id": "research_hn_punchers_paradise",
+      "name": "Puncher's Paradise",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-12"
+          },
+          {
+            "url": "http://roatansplashinn.com/en/roatan-diving-sites/roatan-dive-sites-map/",
+            "read": "2026-12-12",
+            "archive": "https://web.archive.org/web/20190717154450/http://roatansplashinn.com/en/roatan-diving-sites/roatan-dive-sites-map/"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.2856462,
+        "lon": -86.6038198,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-12",
+            "lat": 16.2856462,
+            "lon": -86.6038198,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this West Bay mooring, about 170 m from Sea Quest Deep. Splash Inn's archived dive-site map lists Puncher's Paradise among its West Bay sites, between Sea Quest Deep and Tabyana.",
+      "review": {
+        "state": "approved",
+        "date": "2026-12-12",
+        "by": "maintainer"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": [
+            "way/513403426"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-12",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-12",
+        "agrees": true,
+        "facts": "8567427dc04d077dd23d3152f8f94c75da0878ef68363ac3db5a7e2c6ccf5f64"
+      }
     }
   ],
   "withdrawn_curated": []
