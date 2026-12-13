@@ -72,3 +72,13 @@ Sites the registers do not list (reefs, walls, shore dives) are researched
 from published pages under the rules in [research/README.md](research/README.md).
 Every fact cites the pages behind it; no page text is kept. A researched site
 ships marked "Not verified" in the app and is never picked for a diver by GPS.
+
+## Unverified OpenStreetMap sites
+
+An OpenStreetMap dive site its mapper tagged `verified=no` ships the same way:
+researched, from a map (`position_from: map`), so it is marked "Not verified",
+never picked by GPS, and offered only within 2 km of its point. Nearly all
+of them come from one 2010 import copied from a dive directory; where a park
+publishes positions, those points lie a median of about 570 m off (Bonaire),
+and up to 8 km off on Cozumel. A mapper who checks a site and removes the tag
+makes it verified again at the next harvest.

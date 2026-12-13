@@ -277,7 +277,8 @@ TRUST_LEVELS = ("verified", "researched")
 
 # The sources whose records were gathered by research rather than read
 # from a register: every record of theirs is `researched`, and every
-# record of any other source `verified`.
+# record of any other source `verified`, except one its mapper marked
+# unverified, which ships `researched` from a map (src_osm.is_unverified).
 RESEARCHED_SOURCES = ("curated", "research")
 
 # Why a researched record was withdrawn from the catalogue.
@@ -538,6 +539,9 @@ def validate_catalogue(doc: dict) -> list[str]:
             problems.append(f"{site_id}: trust {record.get('trust')!r}")
         elif (record.get("trust") == "researched") != (
             record.get("source") in RESEARCHED_SOURCES
+            # A register's own record its mapper marked unverified ships as a
+            # researched map reading (src_osm.is_unverified).
+            or record.get("position_from") == "map"
         ):
             problems.append(
                 f"{site_id}: trust {record.get('trust')!r} does not fit "

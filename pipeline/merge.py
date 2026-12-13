@@ -202,7 +202,11 @@ def _catalogue_record(record: dict, places, curated_countries: dict) -> dict:
         country_code=code,
         country=country,
         kind=record["kind"],
-        trust="researched" if record["source"] in RESEARCHED_SOURCES else "verified",
+        trust=(
+            "researched"
+            if record["source"] in RESEARCHED_SOURCES or record.get("unverified")
+            else "verified"
+        ),
         position_from=record.get("position_from"),
     )
 
