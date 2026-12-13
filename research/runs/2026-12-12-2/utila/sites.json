@@ -1,0 +1,76 @@
+{
+ "sites": [
+  {
+   "id": "research_hn_black_hills",
+   "name": "Black Hills",
+   "area": "Utila",
+   "country_code": "HN",
+   "named": {
+    "place": "Utila",
+    "sources": [
+     {
+      "url": "https://www.roatanmarinepark.org/resources",
+      "read": "2026-12-12"
+     },
+     {
+      "url": "https://www.scubadiving.com/travel/dive-guide-bay-islands-honduras",
+      "read": "2026-12-12"
+     },
+     {
+      "url": "https://www.scubatravel.co.uk/honduras.html",
+      "read": "2026-12-12"
+     }
+    ],
+    "osm": "relation/5901151"
+   },
+   "position": {
+    "lat": 16.094685,
+    "lon": -86.869262,
+    "sources": [
+     {
+      "url": "https://www.roatanmarinepark.org/resources",
+      "read": "2026-12-12",
+      "lat": 16.094685,
+      "lon": -86.869262,
+      "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+     }
+    ]
+   },
+   "note": "The park layer carries this one Utila mooring. Scuba Diving magazine's Bay Islands guide describes Black Hills as a seamount off Utila's south side with a coral peak at about 10 to 15 m, and SCUBA Travel's Honduras page names it among Utila's best dives.",
+   "review": {
+    "state": "pending"
+   },
+   "withdrawn": null,
+   "second_pass": {
+    "date": "2026-12-12",
+    "agrees": true,
+    "facts": "5da1afb49d04565c3d855a17300e047a0f6e3b0b1d1e2118048cf6d11a1985f7"
+   },
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-12",
+     "osm": [
+      "way/492449780"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-12",
+     "osm": [
+      "relation/5901151"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-12",
+     "osm": []
+    }
+   ]
+  }
+ ],
+ "withdrawn_curated": []
+}

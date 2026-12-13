@@ -1,0 +1,213 @@
+{
+ "sites": [
+  {
+   "id": "research_hn_barrys_reef",
+   "name": "Barry's Reef",
+   "area": "Roatan",
+   "country_code": "HN",
+   "named": {
+    "place": "Roatán",
+    "sources": [
+     {
+      "url": "https://www.roatanmarinepark.org/resources",
+      "read": "2026-12-12"
+     },
+     {
+      "url": "http://www.fantasyislandresort.com/buceo/buceonorte1.html",
+      "read": "2026-12-12",
+      "archive": "https://web.archive.org/web/20011102063713/http://www.fantasyislandresort.com/buceo/buceonorte1.html"
+     },
+     {
+      "url": "https://www.westbaydivers.com/roatandivesites",
+      "read": "2026-12-12",
+      "archive": "https://web.archive.org/web/20201129193649/https://www.westbaydivers.com/roatandivesites"
+     }
+    ],
+    "osm": "relation/5989963"
+   },
+   "position": {
+    "lat": 16.3417867,
+    "lon": -86.5613468,
+    "sources": [
+     {
+      "url": "https://www.roatanmarinepark.org/resources",
+      "read": "2026-12-12",
+      "lat": 16.3417867,
+      "lon": -86.5613468,
+      "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+     }
+    ]
+   },
+   "note": "The park names this Sandy Bay mooring, about 420 m from Spooky Channel. Fantasy Island's archived Sandy Bay list (2001) and West Bay Divers' archived north-west list (2020) both place Barry's Reef between Spooky Channel and Wrasse Hole. The park has a separate BARRY'S CORNER mooring about 2 km to the south-west, near El Aguila.",
+   "review": {
+    "state": "pending"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-12",
+     "osm": [
+      "way/513403405"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-12",
+     "osm": [
+      "relation/5989963"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-12",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-12",
+    "agrees": true,
+    "facts": "8ca133e2ce1bee95d3f85bf1adce28257d8eeab6702c05e4d768811448d89976"
+   }
+  },
+  {
+   "id": "research_hn_eddies_trifecta",
+   "name": "Eddie's Trifecta",
+   "area": "Roatan",
+   "country_code": "HN",
+   "named": {
+    "place": "Roatán",
+    "sources": [
+     {
+      "url": "https://www.roatanmarinepark.org/resources",
+      "read": "2026-12-12"
+     },
+     {
+      "url": "https://coconuttreedivers.com/scuba-diving-roatan/over-80-dive-sites-to-visit-in-caribbean-roatan-honduras/",
+      "read": "2026-12-12",
+      "archive": "https://web.archive.org/web/20190717091844/https://coconuttreedivers.com/scuba-diving-roatan/over-80-dive-sites-to-visit-in-caribbean-roatan-honduras/"
+     }
+    ],
+    "osm": "relation/5989963"
+   },
+   "position": {
+    "lat": 16.282547,
+    "lon": -86.603595,
+    "sources": [
+     {
+      "url": "https://www.roatanmarinepark.org/resources",
+      "read": "2026-12-12",
+      "lat": 16.282547,
+      "lon": -86.603595,
+      "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+     }
+    ]
+   },
+   "note": "The park names this West Bay mooring, about 210 m from Tabyana. Coconut Tree Divers' archived site page (2019) names Eddie's Trifecta in one heading with six other moorings, Puncher's Paradise and Deep Sea Quest among them, under a single description of sandy flats above a mini wall. The page gives no area; the West Bay placement comes from the park.",
+   "review": {
+    "state": "pending"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-12",
+     "osm": [
+      "way/513403426"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-12",
+     "osm": [
+      "relation/5989963"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-12",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-12",
+    "agrees": true,
+    "facts": "d519f104a2cc296a81d0a2342b69533a1a3b43f5bab6af10f784ffbabe342136"
+   }
+  },
+  {
+   "id": "research_hn_land_of_the_giants",
+   "name": "Land of the Giants",
+   "area": "Roatan",
+   "country_code": "HN",
+   "named": {
+    "place": "Roatán",
+    "sources": [
+     {
+      "url": "https://www.roatanmarinepark.org/resources",
+      "read": "2026-12-12"
+     },
+     {
+      "url": "https://www.scubadiving.com/travel/dive-guide-bay-islands-honduras",
+      "read": "2026-12-12"
+     }
+    ],
+    "osm": "relation/5989963"
+   },
+   "position": {
+    "lat": 16.36848,
+    "lon": -86.508575,
+    "sources": [
+     {
+      "url": "https://www.roatanmarinepark.org/resources",
+      "read": "2026-12-12",
+      "lat": 16.36848,
+      "lon": -86.508575,
+      "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+     }
+    ]
+   },
+   "note": "The park names this north-shore mooring in the Mud Hole area, about 2.2 km from Liam's Lair. Scuba Diving magazine's Bay Islands guide describes Land of the Giants, in its Roatan section, as coral pillars rising from a sand plateau at about 30 m.",
+   "review": {
+    "state": "pending"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-12",
+     "osm": [
+      "way/490510111"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-12",
+     "osm": [
+      "relation/5989963"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-12",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-12",
+    "agrees": true,
+    "facts": "0e4539c30576773f946cae385d56416330e0def8bdd1c1424dc5beb6ebfa6980"
+   }
+  }
+ ],
+ "withdrawn_curated": []
+}

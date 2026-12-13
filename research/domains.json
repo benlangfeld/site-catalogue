@@ -203,6 +203,26 @@
     "bibr.com": {
       "kind": "operator",
       "reason": "Bay Islands Beach Resort in Sandy Bay; its own dive page, read through an archive copy; terms: none found in the archive copy; maintainer ruling 2026-12-12"
+    },
+    "fantasyislandresort.com": {
+      "kind": "operator",
+      "reason": "Fantasy Island resort and dive operator on the south shore; its own dive-site pages, read through an archive copy from 2001; terms: none found in the archive copy; maintainer ruling 2026-12-12"
+    },
+    "westbaydivers.com": {
+      "kind": "operator",
+      "reason": "West Bay Divers, a West Bay dive shop; its own dive-site list, read through an archive copy from 2020; terms: none found, bare copyright line; maintainer ruling 2026-12-12"
+    },
+    "coconuttreedivers.com": {
+      "kind": "operator",
+      "reason": "Coconut Tree Divers, a West End and West Bay dive shop; its own dive-site page, read through an archive copy from 2019; terms: none found, bare copyright line; maintainer ruling 2026-12-12"
+    },
+    "scubadiving.com": {
+      "kind": "press",
+      "reason": "Scuba Diving magazine; its Bay Islands dive guide, written with a local underwater photographer; terms: the terms page refuses automated fetches, none read; maintainer ruling 2026-12-12"
+    },
+    "scubatravel.co.uk": {
+      "kind": "press",
+      "reason": "SCUBA Travel, a dive travel guide; its Honduras page; terms: text licensed CC BY 4.0 per its copyright page; maintainer ruling 2026-12-12"
     }
   },
   "cite_only": {
