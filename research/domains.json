@@ -223,6 +223,18 @@
     "scubatravel.co.uk": {
       "kind": "press",
       "reason": "SCUBA Travel, a dive travel guide; its Honduras page; terms: text licensed CC BY 4.0 per its copyright page; maintainer ruling 2026-12-12"
+    },
+    "gob.mx": {
+      "kind": "official",
+      "reason": "Mexico's federal government (CONANP's SIMEC library, the Diario Oficial); every gob.mx host counts as this one domain. The Puerto Morelos park management programme maps the reef units on a gridded map; government public-information terms; maintainer ruling 2026-12-13"
+    },
+    "mexplor.co": {
+      "kind": "operator",
+      "reason": "first-hand: MExplor, runs dive camps on the Puerto Morelos reef; its reef page names the dive sites; terms cover bookings, with no copying or reuse clause; maintainer ruling 2026-12-13"
+    },
+    "wetset.com": {
+      "kind": "operator",
+      "reason": "first-hand: WetSet, Puerto Morelos dive shop; its dive sites page names the reef sites; its terms forbid reproducing site content without permission, and the maintainer ruled it counting for site names only, no text used; maintainer ruling 2026-12-13"
     }
   },
   "cite_only": {
