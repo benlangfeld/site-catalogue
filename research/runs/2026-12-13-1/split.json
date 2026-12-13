@@ -1,0 +1,49 @@
+{
+  "auto": [
+    "research_bq_country_garden",
+    "research_bq_bon_bini_na_kas",
+    "research_bq_petries_pillar",
+    "research_bq_small_wall",
+    "research_bq_chez_hines",
+    "research_bq_no_name_beach",
+    "research_bq_mi_dushi",
+    "research_bq_carls_hill"
+  ],
+  "queue": [
+    "research_bq_bloodlet",
+    "research_bq_jerrys_reef",
+    "research_bq_keepsake",
+    "research_bq_bonaventure",
+    "research_bq_rock_pile",
+    "research_bq_joannes_sunchi",
+    "research_bq_south_bay",
+    "research_bq_hands_off",
+    "research_bq_sharons_serenity",
+    "research_bq_ebos_special",
+    "research_bq_leonoras_reef",
+    "research_bq_knife",
+    "research_bq_rappel",
+    "research_bq_kallis_reef",
+    "research_bq_barkadera",
+    "research_bq_ebos_reef",
+    "research_bq_nearest_point",
+    "research_bq_montes_divi_tree",
+    "research_bq_captain_dons_reef",
+    "research_bq_forest",
+    "research_bq_southwest_corner",
+    "research_bq_munks_haven",
+    "research_bq_sampler",
+    "research_mx_la_pared",
+    "research_mx_los_jardines",
+    "research_mx_la_bocana",
+    "research_mx_cuevones"
+  ],
+  "waiting": [],
+  "audit": [
+    "research_bq_bon_bini_na_kas",
+    "research_bq_carls_hill",
+    "research_bq_mi_dushi",
+    "research_bq_no_name_beach",
+    "research_bq_petries_pillar"
+  ]
+}

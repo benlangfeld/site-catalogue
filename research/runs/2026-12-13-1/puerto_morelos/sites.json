@@ -1,0 +1,289 @@
+{
+ "sites": [
+  {
+   "id": "research_mx_la_pared",
+   "name": "La Pared",
+   "area": "Puerto Morelos",
+   "country_code": "MX",
+   "named": {
+    "place": "The Puerto Morelos barrier reef, off the town of Puerto Morelos",
+    "sources": [
+     {
+      "url": "https://simec.conanp.gob.mx/pdf_libro_pm/83_libro_pm.pdf",
+      "read": "2026-12-13"
+     },
+     {
+      "url": "https://mexplor.co/puerto-morelos-reef/",
+      "read": "2026-12-13"
+     },
+     {
+      "url": "https://wetset.com/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "way/913362254"
+   },
+   "position": {
+    "lat": 20.822055,
+    "lon": -86.875558,
+    "sources": [
+     {
+      "url": "https://simec.conanp.gob.mx/pdf_libro_pm/83_libro_pm.pdf",
+      "read": "2026-12-13",
+      "lat": 20.822055,
+      "lon": -86.875558,
+      "method": "map",
+      "map": "https://simec.conanp.gob.mx/pdf_libro_pm/83_libro_pm.pdf"
+     }
+    ]
+   },
+   "note": "Map reading. CONANP's management programme for the Parque Nacional Arrecife de Puerto Morelos maps the park's reef units on printed page 129, with a latitude and longitude grid printed at one-minute intervals. The page was rendered at five times its size and the grid fitted (longitude -86.9 plus (x minus 405) over 10494 px, latitude 21 minus (y minus 556) over 11209.8 px); the OpenStreetMap coastline drawn through that fit lies within about 50 m of the map's coast from Punta Brava to Punta Petempich, and the town pier within about 30 m. The point is the centre of the southernmost reef shape, beside the map's La Pared label (pixel 661, 2551), and may be off by about 250 m. The map gives no datum; the coastline match shows any shift is under about 50 m.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/22639207"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/913362254"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "2d4267e6bc633172ae42e45dabb630f970c3e883b309f3a4bc6db40ed203c6a9"
+   }
+  },
+  {
+   "id": "research_mx_los_jardines",
+   "name": "Los Jardines",
+   "area": "Puerto Morelos",
+   "country_code": "MX",
+   "named": {
+    "place": "The Puerto Morelos barrier reef, off the town of Puerto Morelos",
+    "sources": [
+     {
+      "url": "https://simec.conanp.gob.mx/pdf_libro_pm/83_libro_pm.pdf",
+      "read": "2026-12-13"
+     },
+     {
+      "url": "https://wetset.com/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "way/913362254"
+   },
+   "position": {
+    "lat": 20.831616,
+    "lon": -86.874576,
+    "sources": [
+     {
+      "url": "https://simec.conanp.gob.mx/pdf_libro_pm/83_libro_pm.pdf",
+      "read": "2026-12-13",
+      "lat": 20.831616,
+      "lon": -86.874576,
+      "method": "map",
+      "map": "https://simec.conanp.gob.mx/pdf_libro_pm/83_libro_pm.pdf"
+     }
+    ]
+   },
+   "note": "Map reading. CONANP's management programme for the Parque Nacional Arrecife de Puerto Morelos maps the park's reef units on printed page 129, with a latitude and longitude grid printed at one-minute intervals. The page was rendered at five times its size and the grid fitted (longitude -86.9 plus (x minus 405) over 10494 px, latitude 21 minus (y minus 556) over 11209.8 px); the OpenStreetMap coastline drawn through that fit lies within about 50 m of the map's coast from Punta Brava to Punta Petempich, and the town pier within about 30 m. The point is the centre of the reef shape beside the map's Los Jardines label (pixel 672, 2444), and may be off by about 650 m, the reach of the reef shape from its centre. The map gives no datum; the coastline match shows any shift is under about 50 m.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/22639207"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/913362254"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "3f3aee3ad2c0ede8c710493ad74acf8196c28a75c22fdfbf0d1624962c525d21"
+   }
+  },
+  {
+   "id": "research_mx_la_bocana",
+   "name": "La Bocana",
+   "area": "Puerto Morelos",
+   "country_code": "MX",
+   "named": {
+    "place": "The Puerto Morelos barrier reef, off the town of Puerto Morelos",
+    "sources": [
+     {
+      "url": "https://simec.conanp.gob.mx/pdf_libro_pm/83_libro_pm.pdf",
+      "read": "2026-12-13"
+     },
+     {
+      "url": "https://mexplor.co/puerto-morelos-reef/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "way/913362254"
+   },
+   "position": {
+    "lat": 20.87386,
+    "lon": -86.8494,
+    "sources": [
+     {
+      "url": "https://simec.conanp.gob.mx/pdf_libro_pm/83_libro_pm.pdf",
+      "read": "2026-12-13",
+      "lat": 20.87386,
+      "lon": -86.8494,
+      "method": "map",
+      "map": "https://simec.conanp.gob.mx/pdf_libro_pm/83_libro_pm.pdf"
+     }
+    ]
+   },
+   "note": "Map reading. CONANP's management programme for the Parque Nacional Arrecife de Puerto Morelos maps the park's reef units on printed page 129, with a latitude and longitude grid printed at one-minute intervals. The page was rendered at five times its size and the grid fitted (longitude -86.9 plus (x minus 405) over 10494 px, latitude 21 minus (y minus 556) over 11209.8 px); the OpenStreetMap coastline drawn through that fit lies within about 50 m of the map's coast from Punta Brava to Punta Petempich, and the town pier within about 30 m. La Bocana is the reef channel opposite the map's coastal La Bocana label, between the south tip of the Picudas reef and the north tip of the Puerto Morelos reef; the point is the middle of that gap (pixel 936, 1970), and may be off by about 300 m. The map gives no datum; the coastline match shows any shift is under about 50 m.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/22639207"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/913362254"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "b52c1a2cefb23e1489dd1d1060c3efe06afb81efe9cf59d03eb65e217a919b18"
+   }
+  },
+  {
+   "id": "research_mx_cuevones",
+   "name": "Cuevones",
+   "area": "Puerto Morelos",
+   "country_code": "MX",
+   "named": {
+    "place": "The Puerto Morelos barrier reef, off the town of Puerto Morelos",
+    "sources": [
+     {
+      "url": "https://simec.conanp.gob.mx/pdf_libro_pm/83_libro_pm.pdf",
+      "read": "2026-12-13"
+     },
+     {
+      "url": "https://mexplor.co/puerto-morelos-reef/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "way/913362254"
+   },
+   "position": {
+    "lat": 20.912826,
+    "lon": -86.829912,
+    "sources": [
+     {
+      "url": "https://simec.conanp.gob.mx/pdf_libro_pm/83_libro_pm.pdf",
+      "read": "2026-12-13",
+      "lat": 20.912826,
+      "lon": -86.829912,
+      "method": "map",
+      "map": "https://simec.conanp.gob.mx/pdf_libro_pm/83_libro_pm.pdf"
+     }
+    ]
+   },
+   "note": "Map reading. CONANP's management programme for the Parque Nacional Arrecife de Puerto Morelos maps the park's reef units on printed page 129, with a latitude and longitude grid printed at one-minute intervals. The page was rendered at five times its size and the grid fitted (longitude -86.9 plus (x minus 405) over 10494 px, latitude 21 minus (y minus 556) over 11209.8 px); the OpenStreetMap coastline drawn through that fit lies within about 50 m of the map's coast from Punta Brava to Punta Petempich, and the town pier within about 30 m. The point is the centre of the small reef shapes in the map's Cuevones unit (pixel 1140, 1533), and may be off by about 750 m, the reach of the reef shapes from the point. The map gives no datum; the coastline match shows any shift is under about 50 m.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/22639207"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/913362254"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "2121ed3bc63f42301e1a08036020409887c2dd15fdf92bb4a47c84782bb3b31b"
+   }
+  }
+ ],
+ "withdrawn_curated": []
+}

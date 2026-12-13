@@ -1,0 +1,2912 @@
+{
+ "sites": [
+  {
+   "id": "research_bq_bloodlet",
+   "name": "Bloodlet",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Leeward north-west coast of Bonaire between Karpata and Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/4266671"
+   },
+   "position": {
+    "lat": 12.21524899,
+    "lon": -68.34152103,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.21524899,
+      "lon": -68.34152103,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 6
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 25
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as site 12 at a stated decimal position. Beyond the Corals lists it under the same number in the park's order.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/1571423645"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/4266671"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "25e0be382f5b9cb55b0707f1d24723a50381be7d269d6f9843274aa0fbe96d40"
+   }
+  },
+  {
+   "id": "research_bq_country_garden",
+   "name": "Country Garden",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Leeward north-west coast of Bonaire between Karpata and Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/4266671"
+   },
+   "position": {
+    "lat": 12.21338896,
+    "lon": -68.33423004,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.21338896,
+      "lon": -68.33423004,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 6
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 25
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as site 14 at a stated decimal position. Beyond the Corals lists it under the same number in the park's order.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "auto"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/1571423645"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/4266671"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "312fca76a5d4bf6930388448dff51912996d80c46ce66777c8bcb02bdfc37d74"
+   }
+  },
+  {
+   "id": "research_bq_bon_bini_na_kas",
+   "name": "Bon Bini na Kas",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Leeward north-west coast of Bonaire between Karpata and Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/4266671"
+   },
+   "position": {
+    "lat": 12.2122,
+    "lon": -68.3294,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.2122,
+      "lon": -68.3294,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 6
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 30
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as site 15 at a stated decimal position. Beyond the Corals lists it under the same number in the park's order.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "auto"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/1571423645"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/4266671"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "0f3774e4d73798d26464e66ad7bf7d3c65a32dbfb83ace702844d7b734d41bab"
+   }
+  },
+  {
+   "id": "research_bq_petries_pillar",
+   "name": "Petrie's Pillar",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Leeward north-west coast of Bonaire between Karpata and Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/4266671"
+   },
+   "position": {
+    "lat": 12.186267,
+    "lon": -68.29645,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.186267,
+      "lon": -68.29645,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "shore"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 9
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 30
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as site 24 at a stated decimal position. Beyond the Corals lists it under the same number in the park's order.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "auto"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/316440331"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/4266671"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "4d8a72145a66300ddbb21b13ecc86f69288fd65fcb7aff1fe8f7a930476fd35d"
+   }
+  },
+  {
+   "id": "research_bq_small_wall",
+   "name": "Small Wall",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Leeward north-west coast of Bonaire between Karpata and Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/4266671"
+   },
+   "position": {
+    "lat": 12.179567,
+    "lon": -68.293483,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.179567,
+      "lon": -68.293483,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 6
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 18
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as site 25 at a stated decimal position. Beyond the Corals lists it under the same number in the park's order.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "auto"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/316440331"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/4266671"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "6dbcee61359bbd602455747fc3b44b56a15d6c6513e4bbf4f6f1bc858c49d586"
+   }
+  },
+  {
+   "id": "research_bq_chez_hines",
+   "name": "Chez Hines",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Leeward south-west coast of Bonaire south of Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/4266671"
+   },
+   "position": {
+    "lat": 12.1191,
+    "lon": -68.293217,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.1191,
+      "lon": -68.293217,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat",
+     "shore"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 9
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 30
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as site 39 at a stated decimal position. Beyond the Corals lists it under the same number in the park's order.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "auto"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/316428452"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/4266671"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "13264b48be0b3d9dd78f5420401fb18ee917eba0e071e9af071401f98b29741b"
+   }
+  },
+  {
+   "id": "research_bq_no_name_beach",
+   "name": "No Name Beach",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.168717,
+    "lon": -68.30515,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.168717,
+      "lon": -68.30515,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 9
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 30
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site A at a stated decimal position. Beyond the Corals lists it under the same letter in the park's order.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "auto"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/317792829"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "ed1d346a98e52e199191429e14fa9cb15d6a00b40bb5723d917ab022e51043cf"
+   }
+  },
+  {
+   "id": "research_bq_jerrys_reef",
+   "name": "Jerry's Reef",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.164683,
+    "lon": -68.29505,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.164683,
+      "lon": -68.29505,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 9
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 30
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site C at a stated decimal position. Beyond the Corals lists it under the same letter in the park's order. Beyond the Corals calls site C Jerry's Sponges, between Ebo's Reef (B) and Just a Nice Dive (D) in the same lettered sequence, so the two pages name the same mooring under different names.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/317792829"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "28664a1bfb7f5b4eae6f841a5d1e14cdae08ec258066ffe1a8bb6d39355578f1"
+   }
+  },
+  {
+   "id": "research_bq_keepsake",
+   "name": "Keepsake",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.146389,
+    "lon": -68.298236,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.146389,
+      "lon": -68.298236,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site F at a stated decimal position. Beyond the Corals lists it under the same letter in the park's order. STINAPA's map gives no description, depth or entry for this site, and the Klein Bonaire site list of Dive with Ebby (divewithebby.net, a domain on no list) marks it closed; the park map still shows it.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/317792829"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "fc7cc270f4f4b86afc21e5433dc43caf6d42533dbd8ad81a2c9b223319d0a21f"
+   }
+  },
+  {
+   "id": "research_bq_bonaventure",
+   "name": "Bonaventure",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.14535,
+    "lon": -68.30445,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.14535,
+      "lon": -68.30445,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 6
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 30
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site G at a stated decimal position. Beyond the Corals lists it under the same letter in the park's order.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/317792829"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "8f32f0de2bbb3536e2e5ee6ccaf7b2061e6665e04eb2d61c79f5f4b780c22273"
+   }
+  },
+  {
+   "id": "research_bq_rock_pile",
+   "name": "Rock Pile",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.147917,
+    "lon": -68.311183,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.147917,
+      "lon": -68.311183,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site I at a stated decimal position. Beyond the Corals lists it under the same letter in the park's order. The map's depth range for this site runs to 100 m, far beyond its neighbours, so no depth is recorded.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/317792829"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "3fb15b601f41135ace34c9eda8c01c7863759b55fec76b3b5f27e0d2d71e1a32"
+   }
+  },
+  {
+   "id": "research_bq_joannes_sunchi",
+   "name": "Joanne's Sunchi",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.149833,
+    "lon": -68.314933,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.149833,
+      "lon": -68.314933,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 6
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 30
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site J at a stated decimal position. Beyond the Corals lists it under the same letter in the park's order.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/12195427"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "79c92a7012f49d42db8d555d6f5155d03cae95376dd7b2249b113479f898e970"
+   }
+  },
+  {
+   "id": "research_bq_south_bay",
+   "name": "South Bay",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.14965,
+    "lon": -68.320133,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.14965,
+      "lon": -68.320133,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 9
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 30
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site L at a stated decimal position. Beyond the Corals lists it under the same letter in the park's order.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/12195427"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "b5beac73e77500d576540b818b106474e197bb511df151d3e6fc0bb4e3a09dbf"
+   }
+  },
+  {
+   "id": "research_bq_hands_off",
+   "name": "Hands Off",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.1502,
+    "lon": -68.323517,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.1502,
+      "lon": -68.323517,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 9
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 30
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site M at a stated decimal position. Beyond the Corals lists it under the same letter in the park's order.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/12195427"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "cf850a3d99f51ada25c1bf04ff45204112f3642d4abb909c2755cb89d1343931"
+   }
+  },
+  {
+   "id": "research_bq_sharons_serenity",
+   "name": "Sharon's Serenity",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.155,
+    "lon": -68.329,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.155,
+      "lon": -68.329,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 6
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 30
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site R at a stated decimal position. Beyond the Corals lists it under the same letter in the park's order. STINAPA states this point to three decimals of a degree, coarser than its neighbours.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/12195427"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "2fe8f18acf6bb295497802ff03ca72b0f6ae861981e9fc9b523b03dd41ed751d"
+   }
+  },
+  {
+   "id": "research_bq_mi_dushi",
+   "name": "Mi Dushi",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.159917,
+    "lon": -68.32585,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.159917,
+      "lon": -68.32585,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 8
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 30
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site T at a stated decimal position. Beyond the Corals lists it under the same letter in the park's order. Beyond the Corals adds Johanna's Revenge as a second name.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "auto"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/12195427"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "f331d2ee6cad0bd937f69a34f31864465cd81c9bbe74109929b70280e0aeb317"
+   }
+  },
+  {
+   "id": "research_bq_carls_hill",
+   "name": "Carl's Hill",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.16421,
+    "lon": -68.323728,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.16421,
+      "lon": -68.323728,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 6
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 30
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site V at a stated decimal position. Beyond the Corals lists it under the same letter in the park's order. Site U, C.H. Annex, lies 43 m away on STINAPA's map and is marked closed there, so it is not recorded.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "auto"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/12195427"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "a714a69764419b1e2c8360e9ab48ea23596db850ce9b78576c7e946180268d54"
+   }
+  },
+  {
+   "id": "research_bq_ebos_special",
+   "name": "Ebo's Special",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.165783,
+    "lon": -68.31925,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.165783,
+      "lon": -68.31925,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 4
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 30
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site W at a stated decimal position. Beyond the Corals lists it under the same letter in the park's order.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/12195427"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "2c63f58cd638e29ce95cd05bbde78328d36d2fe78fb7d20ccc3cabf5bd7123d1"
+   }
+  },
+  {
+   "id": "research_bq_leonoras_reef",
+   "name": "Leonora's Reef",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.167333,
+    "lon": -68.315417,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.167333,
+      "lon": -68.315417,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 8
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 30
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site X at a stated decimal position. Beyond the Corals lists it under the same letter in the park's order.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/12195427"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "25c6817508419c69cd3164144d3728cf625f3dcecb4cdbd37ec70cecb61f19f5"
+   }
+  },
+  {
+   "id": "research_bq_knife",
+   "name": "Knife",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.168667,
+    "lon": -68.313183,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.168667,
+      "lon": -68.313183,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 6
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 30
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site Y at a stated decimal position. Beyond the Corals lists it under the same letter in the park's order. The Klein Bonaire site list of Dive with Ebby (divewithebby.net, a domain on no list) marks it closed; STINAPA's map still describes it with entry and depth.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/12195427"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "35db19f84758442a8bd2445405b5c34b05b8bef949f6cd84e89a01d813669b8f"
+   }
+  },
+  {
+   "id": "research_bq_rappel",
+   "name": "Rappel",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Leeward north-west coast of Bonaire between Karpata and Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-11-18"
+     }
+    ],
+    "osm": "relation/4266671"
+   },
+   "position": {
+    "lat": 12.21745,
+    "lon": -68.3438,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.21745,
+      "lon": -68.3438,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as site 11 at a stated decimal position. Run 2026-11-18-1 had read the point off the park folder's schematic map; run 2026-12-13-1 replaced that reading with the stated point, 61 m away. Beyond the Corals lists it under the same number.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/1571423645"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/4266671"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "9af3fa89de1274038b49decb4fdc381147e9f6db08b61f8cc4261225c19a85f0"
+   }
+  },
+  {
+   "id": "research_bq_kallis_reef",
+   "name": "Kalli's Reef",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Leeward north-west coast of Bonaire between Karpata and Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-11-18"
+     }
+    ],
+    "osm": "relation/4266671"
+   },
+   "position": {
+    "lat": 12.201567,
+    "lon": -68.31075,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.201567,
+      "lon": -68.31075,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat",
+     "shore"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     },
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "contradicts": true
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as site 19 at a stated decimal position. Run 2026-11-18-1 had read the point off the park folder's schematic map; run 2026-12-13-1 replaced that reading with the stated point, 123 m away. Beyond the Corals lists it under the same number. The park folder's table gives boat and shore access, but the dive map shows boat only for this site, so the dive map is listed as contradicting the entry fact and no entry is shipped.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/1571423645"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/4266671"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "342de778ef3bcd672779ec227ad21cd57080e8097a2bde0bcf5782d2b48ac35a"
+   }
+  },
+  {
+   "id": "research_bq_barkadera",
+   "name": "Barkadera",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Leeward north-west coast of Bonaire between Karpata and Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-11-18"
+     }
+    ],
+    "osm": "relation/4266671"
+   },
+   "position": {
+    "lat": 12.19754197,
+    "lon": -68.30470202,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.19754197,
+      "lon": -68.30470202,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as site 21 at a stated decimal position. Run 2026-11-18-1 had read the point off the park folder's schematic map; run 2026-12-13-1 replaced that reading with the stated point, 315 m away. Beyond the Corals lists it under the same number.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/316443990"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/4266671"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "ba8bf46a43f42fdea07ebe374bbe47f662a1a1fe250201a9e8e0e0df71363e83"
+   }
+  },
+  {
+   "id": "research_bq_ebos_reef",
+   "name": "Ebo's Reef",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-11-18"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.165383,
+    "lon": -68.2964,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.165383,
+      "lon": -68.2964,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site B at a stated decimal position. Run 2026-11-18-1 had read the point off the park folder's schematic map; run 2026-12-13-1 replaced that reading with the stated point, 193 m away. Beyond the Corals lists it under the same letter.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/317792829"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "81b3f78c5fbdbcd638eb631f38977ae7ecce14ef570c1c4459b903e4fc448872"
+   }
+  },
+  {
+   "id": "research_bq_nearest_point",
+   "name": "Nearest Point",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-11-18"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.153846,
+    "lon": -68.293098,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.153846,
+      "lon": -68.293098,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site E at a stated decimal position. Run 2026-11-18-1 had read the point off the park folder's schematic map; run 2026-12-13-1 replaced that reading with the stated point, 596 m away. Beyond the Corals lists it under the same letter.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/317792829"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "4d08415ac4364b5bb9d9c86edf3bb7a8a643f7c4bba755b7e80230d3341e716c"
+   }
+  },
+  {
+   "id": "research_bq_montes_divi_tree",
+   "name": "Monte's Divi Tree",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-11-18"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.14565,
+    "lon": -68.30855,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.14565,
+      "lon": -68.30855,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site H at a stated decimal position. Run 2026-11-18-1 had read the point off the park folder's schematic map; run 2026-12-13-1 replaced that reading with the stated point, 284 m away. Beyond the Corals lists it under the same letter.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/317792829"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "8922ab79ab74c5b5e04f286687c320d31bf9ac7d572d511b80b00bc071c0301e"
+   }
+  },
+  {
+   "id": "research_bq_captain_dons_reef",
+   "name": "Captain Don's Reef",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-11-18"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.150117,
+    "lon": -68.31735,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.150117,
+      "lon": -68.31735,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site K at a stated decimal position. Run 2026-11-18-1 had read the point off the park folder's schematic map; run 2026-12-13-1 replaced that reading with the stated point, 239 m away. Beyond the Corals lists it under the same letter.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/12195427"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "9c39ff58e6ea9d88b6b48c4327ebf9a58eef4c6e1ec0b5796ae948615d30a425"
+   }
+  },
+  {
+   "id": "research_bq_forest",
+   "name": "Forest",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-11-18"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.14903,
+    "lon": -68.32651,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.14903,
+      "lon": -68.32651,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site N at a stated decimal position. Run 2026-11-18-1 had read the point off the park folder's schematic map; run 2026-12-13-1 replaced that reading with the stated point, 305 m away. Beyond the Corals lists it under the same letter.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/12195427"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "90a003a46bd1b89fffc4c186e92c8e73f19cbac0dd01a77dd59220e32d2b0056"
+   }
+  },
+  {
+   "id": "research_bq_southwest_corner",
+   "name": "Southwest Corner",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-11-18"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.14955,
+    "lon": -68.3295,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.14955,
+      "lon": -68.3295,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site O at a stated decimal position. Run 2026-11-18-1 had read the point off the park folder's schematic map; run 2026-12-13-1 replaced that reading with the stated point, 249 m away. Beyond the Corals lists it under the same letter.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/12195427"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "eb819dfe8f338377e757f998d933e6a6fa5ad7c19ead049c120984d074c4c52a"
+   }
+  },
+  {
+   "id": "research_bq_munks_haven",
+   "name": "Munk's Haven",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-11-18"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.151583,
+    "lon": -68.329883,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.151583,
+      "lon": -68.329883,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site P at a stated decimal position. Run 2026-11-18-1 had read the point off the park folder's schematic map; run 2026-12-13-1 replaced that reading with the stated point, 312 m away. Beyond the Corals lists it under the same letter.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/12195427"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "c8e5f60cc3797487a19dde6e1b50690cb4f0bcd7ab823edff4726c86e0880cd8"
+   }
+  },
+  {
+   "id": "research_bq_sampler",
+   "name": "Sampler",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     },
+     {
+      "url": "https://beyondthecorals.com/bonaire/dive-sites/",
+      "read": "2026-11-18"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.168817,
+    "lon": -68.31005,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.168817,
+      "lon": -68.31005,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/",
+      "read": "2026-11-18"
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site Z at a stated decimal position. Run 2026-11-18-1 had read the point off the park folder's schematic map; run 2026-12-13-1 replaced that reading with the stated point, 496 m away. Beyond the Corals lists it under the same letter.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/12195427"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "ec1780722073d5d0bd14466356ddf20d96349dd2cebed32d24f60a4c975c253b"
+   }
+  }
+ ],
+ "withdrawn_curated": []
+}
