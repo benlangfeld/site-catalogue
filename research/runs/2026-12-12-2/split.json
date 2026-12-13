@@ -1,0 +1,15 @@
+{
+  "auto": [
+    "research_hn_land_of_the_giants",
+    "research_hn_black_hills"
+  ],
+  "queue": [
+    "research_hn_barrys_reef",
+    "research_hn_eddies_trifecta"
+  ],
+  "waiting": [],
+  "audit": [
+    "research_hn_black_hills",
+    "research_hn_land_of_the_giants"
+  ]
+}
