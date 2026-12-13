@@ -731,6 +731,16 @@ class ResearchedTrustTest(unittest.TestCase):
         self.assertEqual(list(record)[-2:], ["trust", "position_from"])
         self.assertEqual(record["position_from"], "map")
 
+    def test_a_register_record_marked_unverified_may_be_a_researched_map_reading(self):
+        # An OpenStreetMap site its mapper tagged verified=no.
+        self.assertEqual(
+            fmt.validate_catalogue(
+                _doc([_record(trust="researched", position_from="map",
+                              lat=20.3, lon=-87.0)])
+            ),
+            [],
+        )
+
     def test_validate_rejects_researched_trust_outside_researched_sources(self):
         problems = fmt.validate_catalogue(
             _doc([_record(trust="researched")])

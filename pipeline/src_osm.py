@@ -111,6 +111,20 @@ def is_business(tags: dict, name: str) -> bool:
     return _BUSINESS_NAME.search(name or "") is not None
 
 
+def is_unverified(tags: dict) -> bool:
+    """Whether the object's mapper tagged it verified=no.
+
+    A 2010 import copied about 950 dive sites into OpenStreetMap from a dive
+    directory and tagged each verified=no, asking a later mapper to check
+    the point and remove the tag. Where a park publishes its own positions
+    those points lie a median of about 570 m off, and kilometres off on
+    Cozumel, so a site still carrying the tag ships as a map reading: not
+    verified, never matched automatically, offered only near its point.
+    """
+    value = str(tags.get("verified", "")).strip().lower()
+    return value == "no" or value.startswith("no,")
+
+
 def site_name(tags: dict) -> str | None:
     """The name a scuba-tagged object ships under, or None when it has
     none. The description stood in for a missing name before this slice;
@@ -212,27 +226,29 @@ def site_records(rows: list[dict]) -> tuple[list[dict], collections.Counter]:
         description = "\n\n".join(
             part for part in (tags.get("description"), tags.get("note")) if part
         )
-        kept.append(
-            rec.working(
-                id=f"osm_{element['type']}_{element['id']}",
-                name=name,
-                lat=lat,
-                lon=lon,
-                source="osm",
-                kind="site",
-                source_ref=_ref(element),
-                types=types,
-                max_depth=max_depth,
-                min_depth=min_depth,
-                description=description or None,
-                hazards=tags.get("scuba_diving:hazard"),
-                website=tags.get("website") or tags.get("contact:website"),
-                entry_type=tags.get("scuba_diving:entry"),
-                features=features,
-                water_type=water,
-                geocoded=element.get("geocoded"),
-            )
+        record = rec.working(
+            id=f"osm_{element['type']}_{element['id']}",
+            name=name,
+            lat=lat,
+            lon=lon,
+            source="osm",
+            kind="site",
+            source_ref=_ref(element),
+            types=types,
+            max_depth=max_depth,
+            min_depth=min_depth,
+            description=description or None,
+            hazards=tags.get("scuba_diving:hazard"),
+            website=tags.get("website") or tags.get("contact:website"),
+            entry_type=tags.get("scuba_diving:entry"),
+            features=features,
+            water_type=water,
+            geocoded=element.get("geocoded"),
         )
+        if is_unverified(tags) and record["lat"] is not None:
+            record["unverified"] = True
+            record["position_from"] = "map"
+        kept.append(record)
     return kept, dropped
 
 

@@ -37,6 +37,9 @@ from places import Place  # noqa: E402
 
 _SAMPLES = os.path.join(_HERE, "samples")
 
+# The sample OpenStreetMap dive site still tagged verified=no by its mapper.
+_UNVERIFIED_OSM = "osm_node_663869458"
+
 
 def _bytes(name):
     with open(os.path.join(_SAMPLES, name), "rb") as file:
@@ -209,8 +212,17 @@ class BuildTest(unittest.TestCase):
 
     def test_other_sources_verified(self):
         for record in self.records:
-            if record["source"] != "curated":
+            if record["source"] != "curated" and record["id"] != _UNVERIFIED_OSM:
                 self.assertEqual(record["trust"], "verified", record["id"])
+                self.assertNotIn("position_from", record, record["id"])
+
+    def test_an_openstreetmap_site_its_mapper_marked_unverified_is_researched(self):
+        # Never matched automatically, offered only near its point, shown
+        # as not verified; OpenStreetMap stays its source.
+        site = self.by_id[_UNVERIFIED_OSM]
+        self.assertEqual(site["trust"], "researched")
+        self.assertEqual(site["position_from"], "map")
+        self.assertEqual(site["source"], "osm")
 
     def test_a_curated_site_keeps_its_own_region_and_details(self):
         wreck = self.by_id["curated_nj_pocopson"]

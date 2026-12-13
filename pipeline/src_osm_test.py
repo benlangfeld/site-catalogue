@@ -246,6 +246,36 @@ class SiteRecordsTest(unittest.TestCase):
         )
         self.assertIsNone(_site(self.elements[663869401])[0]["geocoded"])
 
+    def test_a_site_its_mapper_marked_unverified_is_a_map_reading(self):
+        # A 2010 import copied hundreds of sites from a dive directory and
+        # tagged each verified=no; measured against park positions they
+        # lie hundreds of metres to kilometres off.
+        record, _ = _site(self.elements[663869458])
+        self.assertTrue(record["unverified"])
+        self.assertEqual(record["position_from"], "map")
+
+    def test_a_site_whose_unverified_tag_was_removed_is_not(self):
+        # The same import, after an editor checked it and dropped the tag.
+        record, _ = _site(self.elements[663869563])
+        self.assertNotIn("unverified", record)
+        self.assertNotIn("position_from", record)
+
+    def test_an_unverified_site_with_no_position_is_no_map_reading(self):
+        # Nothing to read off a map, and nothing GPS matching could pick.
+        element = dict(self.elements[663869458])
+        del element["lat"], element["lon"]
+        record, _ = _site(element)
+        self.assertNotIn("unverified", record)
+        self.assertNotIn("position_from", record)
+
+    def test_only_a_no_marks_a_site_unverified(self):
+        for value, unverified in (("no", True), (" No ", True),
+                                  ("yes", False), ("", False)):
+            element = dict(self.elements[663869401])
+            element["tags"] = dict(element["tags"], verified=value)
+            record, _ = _site(element)
+            self.assertEqual(record.get("unverified", False), unverified, value)
+
     def test_a_depth_in_feet_is_converted(self):
         element = dict(self.elements[663869401])
         element["tags"] = dict(
