@@ -235,6 +235,10 @@
     "wetset.com": {
       "kind": "operator",
       "reason": "first-hand: WetSet, Puerto Morelos dive shop; its dive sites page names the reef sites; its terms forbid reproducing site content without permission, and the maintainer ruled it counting for site names only, no text used; maintainer ruling 2026-12-13"
+    },
+    "divewithebby.net": {
+      "kind": "operator",
+      "reason": "first-hand: Dive with Ebby, a private dive guide on Bonaire whose dive map page names and describes the park's sites by number and letter; terms: none found, bare copyright line; maintainer ruling 2026-12-13"
     }
   },
   "cite_only": {

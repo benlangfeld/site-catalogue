@@ -1,0 +1,125 @@
+{
+ "sites": [
+  {
+   "id": "research_bq_valleries_hill",
+   "name": "Vallerie's Hill",
+   "area": "Bonaire",
+   "country_code": "BQ",
+   "named": {
+    "place": "Klein Bonaire, the islet off Kralendijk",
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://www.divewithebby.net/boniare-dive-map",
+      "read": "2026-12-13"
+     }
+    ],
+    "osm": "relation/5176051"
+   },
+   "position": {
+    "lat": 12.156999,
+    "lon": -68.327,
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "lat": 12.156999,
+      "lon": -68.327,
+      "map": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     }
+    ]
+   },
+   "entry": {
+    "value": [
+     "boat"
+    ],
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/"
+     },
+     {
+      "url": "https://www.divewithebby.net/boniare-dive-map",
+      "read": "2026-12-13"
+     }
+    ]
+   },
+   "min_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 30,
+      "unit": "ft"
+     },
+     {
+      "url": "https://www.divewithebby.net/boniare-dive-map",
+      "read": "2026-12-13",
+      "value": 30,
+      "unit": "ft"
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "read": "2026-12-13",
+      "archive": "https://web.archive.org/web/20260713153617/https://stinapabonaire.org/bonaire-national-marine-park/dive-map/",
+      "value": 100,
+      "unit": "ft"
+     },
+     {
+      "url": "https://www.divewithebby.net/boniare-dive-map",
+      "read": "2026-12-13",
+      "value": 100,
+      "unit": "ft"
+     }
+    ]
+   },
+   "note": "STINAPA's dive map places this mooring as Klein Bonaire site S at a stated decimal position, and its description gives a depth range in feet. Dive with Ebby's dive map page names it under the same letter in the park's order, spelt Valerie's Hill, as a boat dive for all levels; its description follows STINAPA's closely. STINAPA writes the longitude with two trailing zeros, so to three decimals of a degree. Site Q, Twixt, about 480 m south-west on the same map, is marked closed by both pages that name it besides STINAPA, so it is not recorded.",
+   "review": {
+    "state": "approved",
+    "date": "2026-12-13",
+    "by": "maintainer"
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "way/12195427"
+     ]
+    },
+    {
+     "name": "in_place",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": [
+      "relation/5176051"
+     ]
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-13",
+     "osm": []
+    }
+   ],
+   "second_pass": {
+    "date": "2026-12-13",
+    "agrees": true,
+    "facts": "3d526575d1e038ca6705b3bba4d014dff42cba892b076c50a1bbc487a8a43a2e"
+   }
+  }
+ ]
+}
