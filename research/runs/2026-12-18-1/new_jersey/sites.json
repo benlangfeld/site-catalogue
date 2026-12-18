@@ -305,11 +305,12 @@
      }
     ]
    },
-   "note": "The position is AWOIS record 1554. NOAA grades it Low, but its history says a later survey found the wreck with full multibeam coverage and moved the charted symbol to this point. The wreck's identity is uncertain: the Swim and Scuba writer says divers once called it the Cindy, and a fishing paper argues a nearby wreck fits better. AWOIS's least depth (27.7 m) is left out because it is deeper than the 90 ft both operators give. One older Gypsy Blood page says 125 ft, which looks like another wreck's depth on a reused template; it is not cited.",
+   "note": "The position is AWOIS record 1554. NOAA grades it Low; its history says a later survey located a wreck with full multibeam coverage and moved the charted symbol there, from a 1932 report placed only to within a mile, and it ties the same LORAN rates to a wreck called N.W. Irmac. The surveyed wreck's least depth (27.7 m, about 91 ft) is deeper than the 90 ft seabed both operators give for the Asfalto, whose relief they put at 15 ft, so the surveyed wreck may not be the one divers visit; the point is kept at the maintainer's request and the least depth is left out. The Swim and Scuba writer says divers once called it the Cindy, and a fishing paper argues a nearby wreck fits better. One older Gypsy Blood page says 125 ft, which looks like another wreck's depth on a reused template; it is not cited.",
    "review": {
-    "state": "approved",
+    "state": "rejected",
     "date": "2026-12-18",
-    "by": "maintainer"
+    "by": "maintainer",
+    "reason": "The surveyed wreck at NOAA's point tops out deeper than the seabed divers give for the Asfalto, and the record ties the same LORAN reading to another wreck, so the point may mark a different wreck; kept as rejected until a counting page places the dived wreck."
    },
    "withdrawn": null,
    "checks": [
@@ -394,7 +395,7 @@
      }
     ]
    },
-   "note": "The Coast Survey steamer Robert J. Walker, lost in 1860, known to local divers as the $25 wreck and identified by NOAA in 2013; NOAA's page says no permit is needed to dive it but nothing may be disturbed. The ScubaBoard post reposts a press item about a diver's talk that names it as the divers' $25 wreck. The position is the named wreck point in NOAA's electronic chart layer (source date 2014), with its least depth. AWOIS record 2480, an unnamed diver report fixed by LORAN about 400 m away, is set aside: the record does not name the Walker, and the NOAA report that links the two could not be read. Stockton University's 2015 survey paper also describes the wreck, but its site terms reserve all rights, so it is not used.",
+   "note": "The Coast Survey steamer Robert J. Walker, lost in 1860, known to local divers as the $25 wreck and identified by NOAA in 2013; NOAA's page says no permit is needed to dive it but nothing may be disturbed. The ScubaBoard post reposts a press item about a diver's talk that names it as the divers' $25 wreck. The position is the named wreck point in NOAA's electronic chart layer (source date 2014), with its least depth. AWOIS record 2480, an unnamed diver report fixed by LORAN about 400 m away, is set aside: the record does not name the Walker, and the NOAA report that links the two could not be read. Stockton University's 2015 survey paper also describes the wreck, but its site terms reserve all rights, so it is not used. ScubaBoard was ruled for trip reports and this page is a press repost, not one; the maintainer kept the entry on NOAA's FAQ, which says divers visit it, with this page as the second naming domain.",
    "review": {
     "state": "approved",
     "date": "2026-12-18",
@@ -536,6 +537,96 @@
     "agrees": true,
     "facts": "249f5ba9aa2a114834bec6f53a720d78021701fcaad23891529afc6a9c3f57ba"
    }
+  },
+  {
+   "id": "research_us_india_arrow",
+   "name": "India Arrow",
+   "area": "New Jersey",
+   "country_code": "US",
+   "named": {
+    "place": "about 60 miles off Cape May",
+    "sources": [
+     {
+      "url": "https://sanctuaries.noaa.gov/protect/ppw/pdfs/india_arrow.pdf",
+      "read": "2026-12-18"
+     },
+     {
+      "url": "http://downtoolong.com/2007/06/25/india-arrow/",
+      "read": "2026-12-18"
+     }
+    ]
+   },
+   "position": {
+    "lat": 38.55846,
+    "lon": -73.83457,
+    "sources": [
+     {
+      "url": "https://sanctuaries.noaa.gov/protect/ppw/pdfs/india_arrow.pdf",
+      "read": "2026-12-18",
+      "lat": 38.55846,
+      "lon": -73.83457
+     }
+    ]
+   },
+   "max_depth_m": {
+    "sources": [
+     {
+      "url": "https://sanctuaries.noaa.gov/protect/ppw/pdfs/india_arrow.pdf",
+      "read": "2026-12-18",
+      "value": 190,
+      "unit": "ft"
+     },
+     {
+      "url": "http://downtoolong.com/2007/06/25/india-arrow/",
+      "read": "2026-12-18",
+      "value": 190,
+      "unit": "ft"
+     }
+    ]
+   },
+   "types": {
+    "value": [
+     "wreck"
+    ],
+    "sources": [
+     {
+      "url": "https://sanctuaries.noaa.gov/protect/ppw/pdfs/india_arrow.pdf",
+      "read": "2026-12-18"
+     },
+     {
+      "url": "http://downtoolong.com/2007/06/25/india-arrow/",
+      "read": "2026-12-18"
+     }
+    ]
+   },
+   "note": "The tanker India Arrow, torpedoed in 1942, lying nearly upside down. NOAA's 2013 wreck risk report gives this point but credits it to fishing websites rather than a survey, does not know whether a wreck lies there, and draws its account of the wreck from the downtoolong log cited beside it, so the two naming pages are not independent. The same point is AWOIS record 1090, graded Low, whose 1943 fix is good only to within a mile.",
+   "review": {
+    "state": "rejected",
+    "date": "2026-12-18",
+    "by": "maintainer",
+    "reason": "NOAA's position is credited to fishing websites and may not mark a wreck, and the second naming page is the source of NOAA's own account; kept as a lead in the run report until a surveyed position is found."
+   },
+   "withdrawn": null,
+   "checks": [
+    {
+     "name": "in_water",
+     "passed": true,
+     "date": "2026-12-18",
+     "osm": []
+    },
+    {
+     "name": "in_place",
+     "passed": false,
+     "date": "2026-12-18",
+     "osm": []
+    },
+    {
+     "name": "copied_point",
+     "passed": true,
+     "date": "2026-12-18",
+     "osm": []
+    }
+   ]
   }
  ]
 }
