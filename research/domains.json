@@ -239,6 +239,26 @@
     "divewithebby.net": {
       "kind": "operator",
       "reason": "first-hand: Dive with Ebby, a private dive guide on Bonaire whose dive map page names and describes the park's sites by number and letter; terms: none found, bare copyright line; maintainer ruling 2026-12-13"
+    },
+    "noaa.gov": {
+      "kind": "official",
+      "reason": "official: NOAA, the US federal ocean agency (sanctuaries, chart data and the AWOIS wreck register, the Office of Response and Restoration's wreck risk reports); federal works are public domain and NOAA's disclaimer allows copying; maintainer ruling 2026-12-18"
+    },
+    "nps.gov": {
+      "kind": "official",
+      "reason": "official: the US National Park Service, whose submerged resources pages describe the wrecks divers visit in Gateway National Recreation Area; federal works are public domain; maintainer ruling 2026-12-18"
+    },
+    "swimandscuba.com": {
+      "kind": "operator",
+      "reason": "first-hand: Swim and Scuba, a Long Island dive shop whose wreck page describes the New York Bight wrecks it dives, written by a captain diving them since the 1970s; terms: bare copyright line; maintainer ruling 2026-12-18"
+    },
+    "gypsyblooddive.com": {
+      "kind": "operator",
+      "reason": "first-hand: Gypsy Blood, a New Jersey dive boat whose trip pages name the wreck, the dock and the depth of each charter; terms: none found; maintainer ruling 2026-12-18"
+    },
+    "downtoolong.com": {
+      "kind": "other",
+      "reason": "first-hand: a personal dive log of deep New Jersey wreck dives, with depths and conditions; terms: none found; maintainer ruling 2026-12-18"
     }
   },
   "cite_only": {
@@ -275,6 +295,7 @@
     "wikivoyage.org": "CC BY-SA, cannot join an ODbL database",
     "wrecksite.eu": "proprietary",
     "bonaireisland.com": "Tourism Corporation Bonaire; terms reserve all rights, allow personal use only and forbid copying or redistribution for commercial purposes without written permission",
-    "frankosmaps.com": "map publisher (Franko's Bonaire dive map); a chart's set of positions, the map that operator brochures reprint with permission"
+    "frankosmaps.com": "map publisher (Franko's Bonaire dive map); a chart's set of positions, the map that operator brochures reprint with permission",
+    "stockton.edu": "university site whose terms claim copyright in all information and images on it, reserve all rights and require permission to reproduce material; maintainer ruling 2026-12-18"
   }
 }
