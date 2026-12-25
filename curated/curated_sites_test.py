@@ -73,12 +73,16 @@ class ShippedDataTest(unittest.TestCase):
     def test_the_curated_file_is_valid(self):
         curated = curated_sites.load_curated()
 
-        self.assertGreaterEqual(len(curated), 22)
+        self.assertGreaterEqual(len(curated), 2)
         self.assertEqual(
             sum(entry["id"].startswith("curated_mexico_") for entry in curated),
-            22,
+            2,
         )
         self.assertEqual(curated_sites.validate(curated), [])
+        self.assertEqual(
+            {entry["id"] for entry in curated if entry["id"].startswith("curated_mexico_")},
+            {"curated_mexico_maravilla", "curated_mexico_tak_be_lum"},
+        )
 
     def test_the_merge_reads_the_curated_file(self):
         # Curated sites survive every harvest because the merge loads this

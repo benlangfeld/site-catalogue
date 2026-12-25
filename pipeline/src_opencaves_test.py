@@ -14,8 +14,11 @@ import src_opencaves  # noqa: E402
 class OpenCavesTest(unittest.TestCase):
     def test_committed_rows_keep_source_names_and_provenance(self):
         rows = src_opencaves.load()
-        self.assertEqual(len(rows), 11)
-        self.assertEqual(rows[1]["name"], "Chac Àaktun Ja")
+        self.assertEqual(len(rows), 32)
+        self.assertEqual(
+            next(row for row in rows if row["id"] == "opencaves_mexico_calavera")["name"],
+            "Esqueleto",
+        )
         self.assertTrue(rows[0]["source_ref"].startswith("https://opencaves.org/"))
         self.assertEqual({row["id"][:10] for row in rows}, {"opencaves_"})
 
@@ -35,6 +38,44 @@ class OpenCavesTest(unittest.TestCase):
         self.assertEqual(record["entry_type"], "shore")
         self.assertEqual(record["country_hint"], "MX")
         self.assertEqual(record["difficulty"], "technical")
+
+    def test_moved_rows_use_direct_open_caves_provenance(self):
+        rows = {row["id"]: row for row in src_opencaves.load()}
+        moved_ids = {
+            "opencaves_mexico_angelita",
+            "opencaves_mexico_calavera",
+            "opencaves_mexico_carwash",
+            "opencaves_mexico_casa_cenote",
+            "opencaves_mexico_chac_mool",
+            "opencaves_mexico_chikin_ha",
+            "opencaves_mexico_cristal_naharon",
+            "opencaves_mexico_dos_ojos_east",
+            "opencaves_mexico_dos_ojos_west",
+            "opencaves_mexico_dreamgate",
+            "opencaves_mexico_eden_ponderosa",
+            "opencaves_mexico_el_pit",
+            "opencaves_mexico_kalimba",
+            "opencaves_mexico_kukulkan",
+            "opencaves_mexico_mayan_blue",
+            "opencaves_mexico_nicte_ha",
+            "opencaves_mexico_nohoch_nah_chich",
+            "opencaves_mexico_taak_bi_ha",
+            "opencaves_mexico_tajma_ha",
+            "opencaves_mexico_vaca_ha",
+            "opencaves_mexico_zacil_ha",
+        }
+        self.assertTrue(moved_ids <= rows.keys())
+        self.assertTrue(
+            all(rows[site_id]["source_ref"].startswith("https://opencaves.org/caves/")
+                for site_id in moved_ids)
+        )
+        self.assertEqual(rows["opencaves_mexico_angelita"]["name"], "Angelita")
+        self.assertEqual(rows["opencaves_mexico_angelita"]["latitude"], 20.13751)
+        self.assertEqual(rows["opencaves_mexico_calavera"]["name"], "Esqueleto")
+        self.assertEqual(rows["opencaves_mexico_eden_ponderosa"]["name"], "Ponderosa")
+        self.assertEqual(rows["opencaves_mexico_dos_ojos_east"]["name"], "Dos Ojos East")
+        self.assertEqual(rows["opencaves_mexico_tajma_ha"]["name"], "Taj Mahal")
+        self.assertTrue(rows["opencaves_mexico_tajma_ha"]["source_ref"].startswith("https://opencaves.org/caves/"))
 
     def test_invalid_prefix_is_rejected(self):
         rows = src_opencaves.load()
