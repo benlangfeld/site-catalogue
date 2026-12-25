@@ -15,6 +15,15 @@
     "body_of_water": {
       "required": false
     },
+    "coordinate_source": {
+      "required": false
+    },
+    "coordinates_approximate": {
+      "required": false
+    },
+    "coordinates_note": {
+      "required": false
+    },
     "country": {
       "required": false
     },

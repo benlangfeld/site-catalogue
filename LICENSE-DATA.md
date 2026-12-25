@@ -28,6 +28,11 @@ the ODbL database** and are left out of `site_catalogue_open.json`:
 | Hawaii artificial reefs | Not for commercial purposes |
 | OpenCaves cave information | CC BY-SA 4.0, credit OpenCaves and contributors |
 
+Tak Be Luum's name and cave page come from OpenCaves. Its catalogue position is
+separately attributed to [ReefWander](https://reefwander.com/diving/riviera-maya-cenotes/cenote-tak-be-lum/),
+is approximate, and is not GPS verified. That coordinate attribution is not
+represented as OpenCaves data or as covered by OpenCaves' CC BY-SA 4.0 terms.
+
 The same applies to their raw snapshots in the `snapshots-YYYY-MM-DD`
 releases: each file's `TERMS.txt` states its terms.
 

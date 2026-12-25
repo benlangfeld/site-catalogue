@@ -736,28 +736,5 @@
     "water_type": "fresh",
     "hazards": "Depth beyond recreational limits nearby. Permit or fee may be needed.",
     "source": "https://archiv.ub.uni-heidelberg.de/volltextserver/27813/1/Ritter_2019_PhD_Hells_Bells.pdf#page=24"
-  },
-  {
-    "id": "curated_mexico_tak_be_lum",
-    "name": "Cenote Tak Be Lum (Taak Be Lu'um)",
-    "description": "Also published as Tak Be Lu'um and Taak Be Luum. Easy stair access and a shallow cavern in the Dos Ojos area; published operator depths vary from about 6 to 9 m, so buoyancy and silt control are important.",
-    "latitude": 20.3146,
-    "longitude": -87.4002,
-    "country": "Mexico",
-    "region": "Quintana Roo",
-    "website": "https://reefwander.com/diving/riviera-maya-cenotes/cenote-tak-be-lum/",
-    "depthM": 9,
-    "kind": "cenote",
-    "types": [
-      "cenote",
-      "cavern"
-    ],
-    "entry": [
-      "shore"
-    ],
-    "difficulty": "advanced",
-    "water_type": "fresh",
-    "hazards": "Overhead environment; silt can reduce visibility.",
-    "source": "https://reefwander.com/diving/riviera-maya-cenotes/cenote-tak-be-lum/"
   }
 ]

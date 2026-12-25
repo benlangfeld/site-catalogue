@@ -14,7 +14,7 @@ import src_opencaves  # noqa: E402
 class OpenCavesTest(unittest.TestCase):
     def test_committed_rows_keep_source_names_and_provenance(self):
         rows = src_opencaves.load()
-        self.assertEqual(len(rows), 32)
+        self.assertEqual(len(rows), 33)
         self.assertEqual(
             next(row for row in rows if row["id"] == "opencaves_mexico_calavera")["name"],
             "Esqueleto",
@@ -61,6 +61,7 @@ class OpenCavesTest(unittest.TestCase):
             "opencaves_mexico_nohoch_nah_chich",
             "opencaves_mexico_taak_bi_ha",
             "opencaves_mexico_tajma_ha",
+            "opencaves_mexico_tak_be_lum",
             "opencaves_mexico_vaca_ha",
             "opencaves_mexico_zacil_ha",
         }
@@ -75,6 +76,16 @@ class OpenCavesTest(unittest.TestCase):
         self.assertEqual(rows["opencaves_mexico_eden_ponderosa"]["name"], "Ponderosa")
         self.assertEqual(rows["opencaves_mexico_dos_ojos_east"]["name"], "Dos Ojos East")
         self.assertEqual(rows["opencaves_mexico_tajma_ha"]["name"], "Taj Mahal")
+        self.assertEqual(rows["opencaves_mexico_tak_be_lum"]["name"], "Tak Be Luum")
+        self.assertEqual(
+            rows["opencaves_mexico_tak_be_lum"]["coordinate_source"],
+            "https://reefwander.com/diving/riviera-maya-cenotes/cenote-tak-be-lum/",
+        )
+        self.assertTrue(rows["opencaves_mexico_tak_be_lum"]["coordinates_approximate"])
+        self.assertEqual(
+            rows["opencaves_mexico_tak_be_lum"]["coordinates_note"],
+            "Approximate coordinates from ReefWander; not GPS verified.",
+        )
         self.assertTrue(rows["opencaves_mexico_tajma_ha"]["source_ref"].startswith("https://opencaves.org/caves/"))
 
     def test_invalid_prefix_is_rejected(self):

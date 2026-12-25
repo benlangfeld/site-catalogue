@@ -589,6 +589,29 @@
     "longitude": -87.27686
   },
   {
+    "id": "opencaves_mexico_tak_be_lum",
+    "name": "Tak Be Luum",
+    "country_code": "MX",
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "types": [
+      "cenote",
+      "cavern"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "website": "https://opencaves.org/caves/-KPZkVQOEKPukInv0rgq",
+    "source": "opencaves",
+    "source_ref": "https://opencaves.org/caves/-KPZkVQOEKPukInv0rgq",
+    "trust": "researched",
+    "latitude": 20.3146,
+    "longitude": -87.4002,
+    "coordinate_source": "https://reefwander.com/diving/riviera-maya-cenotes/cenote-tak-be-lum/",
+    "coordinates_approximate": true,
+    "coordinates_note": "Approximate coordinates from ReefWander; not GPS verified."
+  },
+  {
     "id": "opencaves_mexico_vaca_ha",
     "name": "Vaca Ha",
     "country_code": "MX",

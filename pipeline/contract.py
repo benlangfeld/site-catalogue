@@ -39,7 +39,8 @@ RECORD_FIELDS = (
     "locality", "island", "body_of_water", "water_type", "max_depth_m",
     "min_depth_m", "types", "entry", "difficulty", "features", "hazards",
     "description", "website", "kind", "source", "source_ref", "trust",
-    "position_from",
+    "position_from", "coordinate_source", "coordinates_approximate",
+    "coordinates_note",
 )
 REQUIRED_FIELDS = frozenset({"id", "name", "source", "trust"})
 

@@ -225,6 +225,27 @@ class RecordTest(unittest.TestCase):
         self.assertEqual(record["water_type"], "salt")
         self.assertEqual(record["difficulty"], "beginner")
 
+    def test_coordinate_provenance_passes_through(self):
+        record = fmt.to_catalogue_record(
+            {
+                "id": "opencaves_mexico_tak_be_lum",
+                "name": "Tak Be Luum",
+                "latitude": 20.3146,
+                "longitude": -87.4002,
+                "coordinate_source": "https://example.org/coordinates",
+                "coordinates_approximate": True,
+                "coordinates_note": "Approximate; not GPS verified.",
+            },
+            source="opencaves",
+            source_ref="https://opencaves.org/caves/example",
+            country_code="MX",
+            country="Mexico",
+            trust="researched",
+        )
+        self.assertEqual(record["coordinate_source"], "https://example.org/coordinates")
+        self.assertTrue(record["coordinates_approximate"])
+        self.assertEqual(record["coordinates_note"], "Approximate; not GPS verified.")
+
 
 class WebsiteTest(unittest.TestCase):
     def test_web_addresses_pass_through(self):
