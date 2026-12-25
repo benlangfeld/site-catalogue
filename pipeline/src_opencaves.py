@@ -45,6 +45,14 @@ def load(path: Path = SOURCE_FILE) -> list[dict]:
             raise ValueError(f"{site_id}: coordinates_approximate must be boolean")
         if row.get("coordinates_approximate") and not row.get("coordinate_source"):
             raise ValueError(f"{site_id}: approximate coordinates need a source")
+        if set(row["types"]) & {"cave", "cavern"}:
+            hazards = row.get("hazards")
+            if not isinstance(hazards, str) or not hazards.strip():
+                raise ValueError(f"{site_id}: cave/cavern needs a hazard line")
+            if "overhead environment" not in hazards.casefold():
+                raise ValueError(
+                    f"{site_id}: cave/cavern hazard line must mention overhead environment"
+                )
     return rows
 
 

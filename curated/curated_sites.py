@@ -72,4 +72,12 @@ def validate(curated: list[dict]) -> list[str]:
             "https://"
         ):
             problems.append(f"{site_id}: source must be an https link")
+        if set(entry.get("types") or ()) & {"cave", "cavern"}:
+            hazards = entry.get("hazards")
+            if not isinstance(hazards, str) or not hazards.strip():
+                problems.append(f"{site_id}: cave/cavern needs a hazard line")
+            elif "overhead environment" not in hazards.casefold():
+                problems.append(
+                    f"{site_id}: cave/cavern hazard line must mention overhead environment"
+                )
     return problems

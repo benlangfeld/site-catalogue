@@ -17,7 +17,8 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVDwY_Luw9uYbYRz",
     "trust": "researched",
     "latitude": 20.13751,
-    "longitude": -87.57778
+    "longitude": -87.57778,
+    "hazards": "Overhead environment; penetration needs training."
   },
   {
     "id": "opencaves_mexico_calavera",
@@ -37,7 +38,9 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVJNdAmA4o9vuJmX",
     "trust": "researched",
     "latitude": 20.2292,
-    "longitude": -87.45729
+    "longitude": -87.45729,
+    "hazards": "Overhead environment; penetration needs training.",
+    "description": "Also known as Calavera and Temple of Doom."
   },
   {
     "id": "opencaves_mexico_caracol",
@@ -77,7 +80,9 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVFrNVdARmBd1gu9",
     "trust": "researched",
     "latitude": 20.27418,
-    "longitude": -87.48621
+    "longitude": -87.48621,
+    "hazards": "Overhead environment; penetration needs training.",
+    "description": "Also known as Aktun Ha."
   },
   {
     "id": "opencaves_mexico_casa_cenote",
@@ -97,7 +102,9 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVM5yUqQ3kX4bqt2",
     "trust": "researched",
     "latitude": 20.26676,
-    "longitude": -87.39189
+    "longitude": -87.39189,
+    "hazards": "Overhead environment; penetration needs training.",
+    "description": "Also known as Casa Cenote and Manatí."
   },
   {
     "id": "opencaves_mexico_chac_mool",
@@ -117,7 +124,8 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVG9GiEDZBuoD-Eo",
     "trust": "researched",
     "latitude": 20.51293,
-    "longitude": -87.24703
+    "longitude": -87.24703,
+    "hazards": "Overhead environment; penetration needs training."
   },
   {
     "id": "opencaves_mexico_chan_aktun_ha",
@@ -185,7 +193,8 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVGi_z4C_Wpo42V9",
     "trust": "researched",
     "latitude": 20.49962,
-    "longitude": -87.26146
+    "longitude": -87.26146,
+    "hazards": "Overhead environment; penetration needs training."
   },
   {
     "id": "opencaves_mexico_chun_ya",
@@ -251,7 +260,9 @@
     "source_ref": "https://opencaves.org/caves/-NS0mrbUnBOzH0J1kGkm",
     "trust": "researched",
     "latitude": 20.20041,
-    "longitude": -87.49999
+    "longitude": -87.49999,
+    "hazards": "Overhead environment; penetration needs training.",
+    "description": "Also known as Naharon."
   },
   {
     "id": "opencaves_mexico_dos_ojos_east",
@@ -271,7 +282,8 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVI6As-MTOD9BQ0C",
     "trust": "researched",
     "latitude": 20.32467,
-    "longitude": -87.39132
+    "longitude": -87.39132,
+    "hazards": "Overhead environment; penetration needs training."
   },
   {
     "id": "opencaves_mexico_dos_ojos_west",
@@ -291,7 +303,8 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVI727bPAYLuZ57-",
     "trust": "researched",
     "latitude": 20.3242,
-    "longitude": -87.39178
+    "longitude": -87.39178,
+    "hazards": "Overhead environment; penetration needs training."
   },
   {
     "id": "opencaves_mexico_dreamgate",
@@ -311,7 +324,8 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVIHfna5pnKxmmqz",
     "trust": "researched",
     "latitude": 20.3053,
-    "longitude": -87.3926
+    "longitude": -87.3926,
+    "hazards": "Overhead environment; penetration needs training."
   },
   {
     "id": "opencaves_mexico_eden_ponderosa",
@@ -331,7 +345,8 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVIaklDt26pJPBUX",
     "trust": "researched",
     "latitude": 20.49177,
-    "longitude": -87.2583
+    "longitude": -87.2583,
+    "hazards": "Overhead environment; penetration needs training."
   },
   {
     "id": "opencaves_mexico_el_pit",
@@ -351,7 +366,8 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVOHg9AafOTvAonr",
     "trust": "researched",
     "latitude": 20.32316,
-    "longitude": -87.40995
+    "longitude": -87.40995,
+    "hazards": "Overhead environment; penetration needs training."
   },
   {
     "id": "opencaves_mexico_hatzutz_actun",
@@ -395,7 +411,8 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVFel2GxOOnCkQNr",
     "trust": "researched",
     "latitude": 20.25125,
-    "longitude": -87.46732
+    "longitude": -87.46732,
+    "hazards": "Overhead environment; cave-diving certification and a qualified guide are required."
   },
   {
     "id": "opencaves_mexico_kukulkan",
@@ -415,7 +432,8 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVL9uucpJVTRdBmK",
     "trust": "researched",
     "latitude": 20.51334,
-    "longitude": -87.24725
+    "longitude": -87.24725,
+    "hazards": "Overhead environment; penetration needs training."
   },
   {
     "id": "opencaves_mexico_mayan_blue",
@@ -435,7 +453,9 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVJByjlbUaBg6uHP",
     "trust": "researched",
     "latitude": 20.19413,
-    "longitude": -87.49629
+    "longitude": -87.49629,
+    "hazards": "Overhead environment; penetration needs training. Permit or fee may be needed.",
+    "description": "Also known as Escondido."
   },
   {
     "id": "opencaves_mexico_nicte_ha",
@@ -455,7 +475,8 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVNXGgSbra4b6eRL",
     "trust": "researched",
     "latitude": 20.32294,
-    "longitude": -87.38004
+    "longitude": -87.38004,
+    "hazards": "Overhead environment; penetration needs training."
   },
   {
     "id": "opencaves_mexico_nohoch_nah_chich",
@@ -475,7 +496,8 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVNge9HQ8UGSwzpG",
     "trust": "researched",
     "latitude": 20.2984,
-    "longitude": -87.4038
+    "longitude": -87.4038,
+    "hazards": "Overhead environment; penetration needs training. Permit or fee may be needed."
   },
   {
     "id": "opencaves_mexico_otoch_ha",
@@ -566,7 +588,8 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVQP2PNj9c43QysV",
     "trust": "researched",
     "latitude": 20.32522,
-    "longitude": -87.39373
+    "longitude": -87.39373,
+    "hazards": "Overhead environment; penetration needs training. Permit or fee may be needed."
   },
   {
     "id": "opencaves_mexico_tajma_ha",
@@ -586,7 +609,8 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVQL4G3Sw3UmAF-h",
     "trust": "researched",
     "latitude": 20.48341,
-    "longitude": -87.27686
+    "longitude": -87.27686,
+    "hazards": "Overhead environment; penetration needs training. Permit or fee may be needed."
   },
   {
     "id": "opencaves_mexico_tak_be_lum",
@@ -609,7 +633,9 @@
     "longitude": -87.4002,
     "coordinate_source": "https://reefwander.com/diving/riviera-maya-cenotes/cenote-tak-be-lum/",
     "coordinates_approximate": true,
-    "coordinates_note": "Approximate coordinates from ReefWander; not GPS verified."
+    "coordinates_note": "Approximate coordinates from ReefWander; not GPS verified.",
+    "hazards": "Overhead environment; silt can reduce visibility.",
+    "description": "Also known as Tak Be Lum and Taak Be Lu'um."
   },
   {
     "id": "opencaves_mexico_vaca_ha",
@@ -629,7 +655,8 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVRbp2hEvAbrS2ww",
     "trust": "researched",
     "latitude": 20.27066,
-    "longitude": -87.4805
+    "longitude": -87.4805,
+    "hazards": "Overhead environment; penetration needs training. Permit or fee may be needed."
   },
   {
     "id": "opencaves_mexico_white_river",
@@ -697,6 +724,7 @@
     "source_ref": "https://opencaves.org/caves/-KPZkVSfwRa4U0d2QHVO",
     "trust": "researched",
     "latitude": 20.27426,
-    "longitude": -87.4882
+    "longitude": -87.4882,
+    "hazards": "Overhead environment; penetration needs training."
   }
 ]

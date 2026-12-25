@@ -39,6 +39,37 @@ class OpenCavesTest(unittest.TestCase):
         self.assertEqual(record["country_hint"], "MX")
         self.assertEqual(record["difficulty"], "technical")
 
+    def test_every_cave_record_has_an_overhead_hazard(self):
+        rows = src_opencaves.load()
+        self.assertTrue(
+            all(
+                "overhead environment" in row["hazards"].casefold()
+                for row in rows
+                if set(row["types"]) & {"cave", "cavern"}
+            )
+        )
+
+    def test_a_cave_without_a_hazard_line_is_rejected(self):
+        rows = src_opencaves.load()
+        rows[0] = dict(rows[0], hazards="")
+        with self.assertRaisesRegex(ValueError, "needs a hazard line"):
+            src_opencaves.load(_write_rows(rows))
+
+    def test_a_cave_hazard_without_overhead_is_rejected(self):
+        rows = src_opencaves.load()
+        rows[0] = dict(rows[0], hazards="Deep water")
+        with self.assertRaisesRegex(ValueError, "overhead environment"):
+            src_opencaves.load(_write_rows(rows))
+
+    def test_familiar_aliases_are_preserved_in_source_descriptions(self):
+        rows = {row["id"]: row for row in src_opencaves.load()}
+        self.assertIn("Calavera", rows["opencaves_mexico_calavera"]["description"])
+        self.assertIn("Temple of Doom", rows["opencaves_mexico_calavera"]["description"])
+        self.assertIn("Casa Cenote", rows["opencaves_mexico_casa_cenote"]["description"])
+        self.assertIn("Naharon", rows["opencaves_mexico_cristal_naharon"]["description"])
+        self.assertIn("Aktun Ha", rows["opencaves_mexico_carwash"]["description"])
+        self.assertIn("Escondido", rows["opencaves_mexico_mayan_blue"]["description"])
+
     def test_moved_rows_use_direct_open_caves_provenance(self):
         rows = {row["id"]: row for row in src_opencaves.load()}
         moved_ids = {
