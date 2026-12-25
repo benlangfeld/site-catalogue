@@ -713,5 +713,511 @@
     "depthM": 9,
     "kind": "reef",
     "source": "https://thescubadirectory.com/divesiteprofile/Coral-Gardens-Grand-Turk-Turks-and-Caicos-Islands-Dive-Site"
+  },
+  {
+    "id": "curated_mexico_angelita",
+    "name": "Cenote Angelita",
+    "description": "Deep open cenote with a hydrogen-sulfide layer and submerged trees; guided shore diving reaches about 30 m. Published entrance fee: MXN 350.",
+    "latitude": 20.1375,
+    "longitude": -87.5783,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://opencaves.info/",
+    "depthM": 30,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cavern"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "advanced",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training.",
+    "source": "https://reefhop.com/yucatan-cenotes/"
+  },
+  {
+    "id": "curated_mexico_calavera",
+    "name": "Cenote Calavera (Temple of Doom)",
+    "description": "Shore cavern dive with three roof openings and a ladder or jump entry, to about 15 m.",
+    "latitude": 20.2292,
+    "longitude": -87.4573,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://opencaves.info/",
+    "depthM": 15,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cavern"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "intermediate",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training.",
+    "source": "https://reefhop.com/yucatan-cenotes/"
+  },
+  {
+    "id": "curated_mexico_carwash",
+    "name": "Cenote Car Wash (Aktun Ha)",
+    "description": "Open cenote with lily pads and a decorated cavern; guided shore dive to about 15 m and a common cavern-training site. Also published as Carwash (Aktun Ha).",
+    "latitude": 20.2747,
+    "longitude": -87.4863,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://opencaves.info/",
+    "depthM": 15,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cavern"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "beginner",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training.",
+    "source": "https://reefhop.com/yucatan-cenotes/"
+  },
+  {
+    "id": "curated_mexico_casa_cenote",
+    "name": "Casa Cenote (Cenote Manatí)",
+    "description": "Open-air mangrove channel where fresh and salt water mix; guided shore cavern dive in about 2-7 m.",
+    "latitude": 20.267,
+    "longitude": -87.3917,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://opencaves.info/",
+    "depthM": 7,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cavern"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "beginner",
+    "water_type": "brackish",
+    "hazards": "Overhead environment; penetration needs training.",
+    "source": "https://reefhop.com/yucatan-cenotes/"
+  },
+  {
+    "id": "curated_mexico_chac_mool",
+    "name": "Cenote Chac Mool",
+    "description": "Two pools linked by a wide cavern with sunbeams and a strong halocline; guided shore dive to about 12 m.",
+    "latitude": 20.5131,
+    "longitude": -87.247,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://opencaves.info/",
+    "depthM": 12,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cavern"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "intermediate",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training.",
+    "source": "https://reefhop.com/yucatan-cenotes/"
+  },
+  {
+    "id": "curated_mexico_chikin_ha",
+    "name": "Cenote Chikin Ha",
+    "description": "High-ceilinged cavern with stalactite curtains and a pronounced halocline; guided shore dive to about 12 m.",
+    "latitude": 20.4992,
+    "longitude": -87.2608,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://opencaves.info/",
+    "depthM": 12,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cavern"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "beginner",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training.",
+    "source": "https://reefhop.com/yucatan-cenotes/"
+  },
+  {
+    "id": "curated_mexico_cristal_naharon",
+    "name": "Cenote Cristal (Naharon)",
+    "description": "Open cenote and cave entrance near Tulum, paired by cave divers with the Mayan Blue/Escondido area across the highway.",
+    "latitude": 20.2003,
+    "longitude": -87.5006,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://opencaves.info/",
+    "depthM": null,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cave"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "advanced",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training.",
+    "source": "https://tulumcityguide.com/downloads/tulum-map.pdf#page=2"
+  },
+  {
+    "id": "curated_mexico_dos_ojos",
+    "name": "Cenote Dos Ojos",
+    "description": "Two sinkholes joined by decorated cavern lines; guided shore dive to about 10 m. Published park tariff: MXN 400.",
+    "latitude": 20.3247,
+    "longitude": -87.3906,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://opencaves.info/",
+    "depthM": 10,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cavern"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "beginner",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training.",
+    "source": "https://tulumcityguide.com/downloads/tulum-map.pdf#page=2"
+  },
+  {
+    "id": "curated_mexico_dreamgate",
+    "name": "Cenote Dreamgate",
+    "description": "Densely decorated cavern with close formations and a halocline; guided shore dive to about 13 m, with the cave zone reported closed.",
+    "latitude": 20.3052,
+    "longitude": -87.3927,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://opencaves.info/",
+    "depthM": 13,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cavern"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "advanced",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training.",
+    "source": "https://reefhop.com/yucatan-cenotes/"
+  },
+  {
+    "id": "curated_mexico_eden_ponderosa",
+    "name": "Cenote Eden (Ponderosa)",
+    "description": "Semi-open jungle cenote with well-lit cavern passages and a halocline; guided shore dive to about 12 m.",
+    "latitude": 20.4917,
+    "longitude": -87.2583,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://opencaves.info/",
+    "depthM": 12,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cavern"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "beginner",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training.",
+    "source": "https://reefhop.com/yucatan-cenotes/"
+  },
+  {
+    "id": "curated_mexico_el_pit",
+    "name": "Cenote El Pit",
+    "description": "Deep open shaft in Dos Ojos park with a halocline and hydrogen-sulfide cloud; guided shore cavern dive to about 30 m. Published park tariff: MXN 1,800.",
+    "latitude": 20.3232,
+    "longitude": -87.4098,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://opencaves.info/",
+    "depthM": 30,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cavern"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "advanced",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training.",
+    "source": "https://tulumcityguide.com/downloads/tulum-map.pdf#page=2"
+  },
+  {
+    "id": "curated_mexico_kalimba",
+    "name": "Cenote Kalimba (Calimba)",
+    "description": "Public sources also spell this site Calimba; the user's 'Kal imba' refers to the same cave entrance near Tulum in Sistema Sac Actun. Published descriptions call it shallow, with reports around 10 m average and 12 m maximum.",
+    "latitude": 20.25109,
+    "longitude": -87.46701,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://mapcarta.com/N4119697080",
+    "depthM": 12,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cave"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "technical",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; cave-diving certification and a qualified guide are required.",
+    "source": "https://mapcarta.com/N4119697080"
+  },
+  {
+    "id": "curated_mexico_kukulkan",
+    "name": "Cenote Kukulkan",
+    "description": "Cavern in the Chac Mool park with formation galleries and several light openings; guided shore dive to about 14 m.",
+    "latitude": 20.5133,
+    "longitude": -87.2472,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://opencaves.info/",
+    "depthM": 14,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cavern"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "beginner",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training.",
+    "source": "https://reefhop.com/yucatan-cenotes/"
+  },
+  {
+    "id": "curated_mexico_maravilla",
+    "name": "Cenote Maravilla",
+    "description": "Open, bottle-shaped cenote on the Ruta de los Cenotes with a deep halocline and mostly open technical diving; access is arranged through local operators.",
+    "latitude": 20.868044,
+    "longitude": -87.024909,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://thecenoteguy.com/cenote-maravilla/",
+    "depthM": 44,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cave"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "technical",
+    "water_type": "fresh",
+    "hazards": "Depth beyond recreational limits nearby. Permit or fee may be needed.",
+    "source": "https://archiv.ub.uni-heidelberg.de/volltextserver/27813/1/Ritter_2019_PhD_Hells_Bells.pdf#page=24"
+  },
+  {
+    "id": "curated_mexico_mayan_blue",
+    "name": "Cenote Mayan Blue (Escondido)",
+    "description": "L-shaped lagoon and Ox Bel Ha entrance with tannin-stained passages, a halocline and cave routes; published dive profiles reach about 26 m.",
+    "latitude": 20.19665,
+    "longitude": -87.50094,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://opencaves.info/",
+    "depthM": null,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cave"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "technical",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training. Permit or fee may be needed.",
+    "source": "https://www.divers.world/divesite/riviera-maya-cenote-region/mayan-blue/"
+  },
+  {
+    "id": "curated_mexico_nicte_ha",
+    "name": "Cenote Nicte Ha",
+    "description": "Lily-pad descent into a decorated cavern; guided shore dive to about 14 m, with shallow water that can become hazy.",
+    "latitude": 20.323,
+    "longitude": -87.3799,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://opencaves.info/",
+    "depthM": 14,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cavern"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "advanced",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training.",
+    "source": "https://tulumcityguide.com/downloads/tulum-map.pdf#page=2"
+  },
+  {
+    "id": "curated_mexico_nohoch_nah_chich",
+    "name": "Cenote Nohoch Nah Chich",
+    "description": "Major cave entrance to Sistema Nohoch Nah Chich/Ox Bel Ha, with upstream routes toward the Blue Abyss and Pet Cemetery; access is controlled.",
+    "latitude": 20.29882,
+    "longitude": -87.40388,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://opencaves.info/",
+    "depthM": null,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cave"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "technical",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training. Permit or fee may be needed.",
+    "source": "https://mapcarta.com/es/26260312"
+  },
+  {
+    "id": "curated_mexico_taak_bi_ha",
+    "name": "Cenote Taak Bi Ha",
+    "description": "Underground cenote in the Dos Ojos area with a decorated cavern and connections toward Dos Ojos and The Pit; access and guide requirements vary.",
+    "latitude": 20.3238,
+    "longitude": -87.3862,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://opencaves.info/",
+    "depthM": null,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cavern"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "advanced",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training. Permit or fee may be needed.",
+    "source": "https://www.tulumcenotestours.com/taak-bi-ha/"
+  },
+  {
+    "id": "curated_mexico_tajma_ha",
+    "name": "Cenote Tajma Ha",
+    "description": "Ornate cavern with a halocline and Sugar Bowl chamber; guided shore dive to about 15 m. Current CREER guidance advises against recreational cavern tours because of silt.",
+    "latitude": 20.4834,
+    "longitude": -87.277,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://opencaves.info/",
+    "depthM": 15,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cavern"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "intermediate",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training. Permit or fee may be needed.",
+    "source": "https://reefhop.com/yucatan-cenotes/"
+  },
+  {
+    "id": "curated_mexico_tak_be_lum",
+    "name": "Cenote Tak Be Lum (Taak Be Lu'um)",
+    "description": "Also published as Tak Be Lu'um and Taak Be Luum. Easy stair access and a shallow cavern in the Dos Ojos area; published operator depths vary from about 6 to 9 m, so buoyancy and silt control are important.",
+    "latitude": 20.3146,
+    "longitude": -87.4002,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://reefwander.com/diving/riviera-maya-cenotes/cenote-tak-be-lum/",
+    "depthM": 9,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cavern"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "advanced",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; silt can reduce visibility.",
+    "source": "https://reefwander.com/diving/riviera-maya-cenotes/cenote-tak-be-lum/"
+  },
+  {
+    "id": "curated_mexico_vaca_ha",
+    "name": "Cenote Vaca Ha",
+    "description": "Small pool on the Cobá road leading to decorated cave passages with large columns; private-property entry uses a ladder and the cave reaches about 24 m.",
+    "latitude": 20.27056,
+    "longitude": -87.48028,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://www.todotulum.com/tulum-cenotes/cenote-vaca-ha/",
+    "depthM": 24,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cave"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "advanced",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training. Permit or fee may be needed.",
+    "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0315821"
+  },
+  {
+    "id": "curated_mexico_zacil_ha",
+    "name": "Cenote Zacil-Ha",
+    "description": "Open pool beside Carwash with access to the mainline toward Room of Tears; shore entry and cave-diving access are distinct.",
+    "latitude": 20.27441,
+    "longitude": -87.48831,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://opencaves.info/",
+    "depthM": null,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cavern"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "intermediate",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training.",
+    "source": "https://tulumcityguide.com/downloads/tulum-map.pdf#page=2"
   }
 ]

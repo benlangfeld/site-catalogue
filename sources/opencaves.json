@@ -1,0 +1,259 @@
+[
+  {
+    "id": "opencaves_mexico_caracol",
+    "name": "Caracol",
+    "country_code": "MX",
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "types": [
+      "cenote",
+      "cave"
+    ],
+    "difficulty": "technical",
+    "hazards": "Overhead environment; access is currently forbidden for cave diving.",
+    "description": "Also published as Dzonot Tucha. OpenCaves reports highly decorated passages with no halocline, but currently marks the cenote closed to cave diving.",
+    "website": "https://opencaves.org/caves/-KPZkVIO3pGi6vOtyBLr",
+    "source": "opencaves",
+    "source_ref": "https://opencaves.org/caves/-KPZkVIO3pGi6vOtyBLr",
+    "trust": "researched",
+    "latitude": 20.2971,
+    "longitude": -87.4147
+  },
+  {
+    "id": "opencaves_mexico_chan_aktun_ha",
+    "name": "Chac Àaktun Ja",
+    "country_code": "MX",
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "types": [
+      "cenote",
+      "cave"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "technical",
+    "hazards": "Overhead environment; severe restriction at the entrance; sidemount recommended.",
+    "description": "Also published as Chac Àaktun Ja and Regina Backdoor. Cave entrance across the highway from Cenote Regina; a saltwater section is reported inside, with possible traverses toward Shoam, Regina and Mayan Blue.",
+    "website": "https://opencaves.org/caves/-KPZkVG2jMULZ3flAnne",
+    "source": "opencaves",
+    "source_ref": "https://opencaves.org/caves/-KPZkVG2jMULZ3flAnne",
+    "trust": "researched",
+    "latitude": 20.19579,
+    "longitude": -87.50603
+  },
+  {
+    "id": "opencaves_mexico_chan_hol",
+    "name": "Chan Hol",
+    "country_code": "MX",
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "max_depth_m": 16.7,
+    "types": [
+      "cenote",
+      "cave"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "technical",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; penetration needs training. Permit or fee may be needed.",
+    "description": "Classic cave entrance to Sistema Toh Ha with decorated passages and archaeological sensitivity; cave-diving access requires appropriate training and care.",
+    "website": "https://www.mexicancaves.org/maps/1733.pdf",
+    "source": "opencaves",
+    "source_ref": "https://opencaves.org/map/-KPZkVGOjIHwy7bURUrt",
+    "trust": "researched",
+    "latitude": 20.158,
+    "longitude": -87.5693
+  },
+  {
+    "id": "opencaves_mexico_chun_ya",
+    "name": "Chun-Ya",
+    "country_code": "MX",
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "types": [
+      "cenote",
+      "cave"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "technical",
+    "hazards": "Overhead environment; key-controlled access.",
+    "description": "Cave entrance in the Nohoch Nah Chich area. A key for the fence can be obtained at Cenote Nohoch Nah Chich; a traverse to Caracol is possible.",
+    "website": "https://opencaves.org/caves/-LUutVKCh1Y5NxVVqR3P",
+    "source": "opencaves",
+    "source_ref": "https://opencaves.org/caves/-LUutVKCh1Y5NxVVqR3P",
+    "trust": "researched",
+    "latitude": 20.3089,
+    "longitude": -87.4212
+  },
+  {
+    "id": "opencaves_mexico_concha",
+    "name": "Concha",
+    "country_code": "MX",
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "types": [
+      "cenote",
+      "cave"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "technical",
+    "hazards": "Overhead environment; multiple restrictions and T-intersections; full-cave training required.",
+    "description": "OpenCaves lists this entrance as Concha in the Aktun-Hu system. The surface entry is shallow, the permanent line quickly enters the cave, and access is for certified cave divers; published access fees are not confirmed.",
+    "website": "https://opencaves.org/caves/-KPZkVHGxSRsSISPDSd4",
+    "source": "opencaves",
+    "source_ref": "https://opencaves.org/caves/-KPZkVHGxSRsSISPDSd4",
+    "trust": "researched",
+    "latitude": 20.319,
+    "longitude": -87.4274
+  },
+  {
+    "id": "opencaves_mexico_hatzutz_actun",
+    "name": "Hatzutz Actun",
+    "country_code": "MX",
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "max_depth_m": 23.5,
+    "types": [
+      "cenote",
+      "cave"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "technical",
+    "hazards": "Overhead environment; multiple restrictions; halocline and possible decompression.",
+    "description": "Also published as Hatzutz Aktun. A decorated cave system with fossils and a halocline reported near 20 m; sidemount is recommended for many restrictions and cavern diving is not advised. Access fees are not confirmed.",
+    "website": "https://opencaves.org/caves/-KPZkVK-HbEHfqAptf7F",
+    "source": "opencaves",
+    "source_ref": "https://opencaves.org/caves/-KPZkVK-HbEHfqAptf7F",
+    "trust": "researched",
+    "latitude": 20.1659,
+    "longitude": -87.5528
+  },
+  {
+    "id": "opencaves_mexico_otoch_ha",
+    "name": "Nariz",
+    "country_code": "MX",
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "types": [
+      "cenote",
+      "cave"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "technical",
+    "hazards": "Overhead environment; key-controlled access; archaeological and fossil material is present.",
+    "description": "OpenCaves lists this entrance as Nariz, also known as Otoch Ha. A key is required, obtained through Zero Gravity or Protec in Tulum; the cave is noted for Ice Age animal bones.",
+    "website": "https://opencaves.org/caves/-KPZkVNP1gaVE-XoVTT1",
+    "source": "opencaves",
+    "source_ref": "https://opencaves.org/caves/-KPZkVNP1gaVE-XoVTT1",
+    "trust": "researched",
+    "latitude": 20.30478,
+    "longitude": -87.43509
+  },
+  {
+    "id": "opencaves_mexico_outland",
+    "name": "Outland",
+    "country_code": "MX",
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "types": [
+      "cenote",
+      "cave"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "technical",
+    "hazards": "Overhead environment; key-controlled access; noticeable flow.",
+    "description": "A shallow, richly decorated cave in the Outland system with noticeable flow and an air dome reported to shelter vampire bats. The key and fees are handled at Rancho Felipe/Cenote Nohoch Nah Chich.",
+    "website": "https://opencaves.org/caves/-KPZkVNzfSSmiBN1SU5j",
+    "source": "opencaves",
+    "source_ref": "https://opencaves.org/caves/-KPZkVNzfSSmiBN1SU5j",
+    "trust": "researched",
+    "latitude": 20.31186,
+    "longitude": -87.42686
+  },
+  {
+    "id": "opencaves_mexico_pedrin_fenomeno",
+    "name": "Fenomeno",
+    "country_code": "MX",
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "max_depth_m": 17,
+    "types": [
+      "cenote",
+      "cave"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "technical",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; remote access; cave-diving training required.",
+    "description": "OpenCaves labels this entrance Fenomeno in Aktun-Hu. The partially collapsed entrance has a 2-3 m surface pool, a mainline around 10 m, and a reported 17 m fossil-bone pit; access is non-commercial and facilities are not reported.",
+    "website": "https://opencaves.org/caves/-KPZkVJYrlkuqXqIz0Zl",
+    "source": "opencaves",
+    "source_ref": "https://opencaves.org/caves/-KPZkVJYrlkuqXqIz0Zl",
+    "trust": "researched",
+    "latitude": 20.3198,
+    "longitude": -87.4273
+  },
+  {
+    "id": "opencaves_mexico_white_river",
+    "name": "White River",
+    "country_code": "MX",
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "types": [
+      "cenote",
+      "cave"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "technical",
+    "hazards": "Overhead environment; access restrictions and variable entries.",
+    "description": "Aktun-Hu cave entrance reached through the Nohoch/Caracol road. OpenCaves reports cave diving is allowed only on Sundays at the listed entrance; downstream passages lead toward Fenomeno and upstream flow is noticeable.",
+    "website": "https://opencaves.org/caves/-KPZkVRuf1rLXfmlMGFL",
+    "source": "opencaves",
+    "source_ref": "https://opencaves.org/caves/-KPZkVRuf1rLXfmlMGFL",
+    "trust": "researched",
+    "latitude": 20.32363,
+    "longitude": -87.4315
+  },
+  {
+    "id": "opencaves_mexico_xulo",
+    "name": "Dzulo",
+    "country_code": "MX",
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "max_depth_m": 27,
+    "types": [
+      "cenote",
+      "cave"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "technical",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; cave-diving training and navigation are required.",
+    "description": "Also published as Dzulo, Dzonot and Cueva Golondrinas. A cave entrance in the Caterpillar system near Muyil, with a reported maximum depth of about 27 m and remote cave-diving access.",
+    "website": "https://opencaves.org/map/-KPZkVIRSm0jLhY4l6lJ",
+    "source": "opencaves",
+    "source_ref": "https://opencaves.org/map/-KPZkVIRSm0jLhY4l6lJ",
+    "trust": "researched",
+    "latitude": 20.0615,
+    "longitude": -87.6276
+  }
+]

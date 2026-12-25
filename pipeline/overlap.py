@@ -55,6 +55,7 @@ RANK = [
     ("osm", "register"),
     ("wikidata", "register"),
 ] + [(source, "register") for source in OWN_TERMS_SOURCES] + [
+    ("opencaves", "site"),
     ("research", "site"),
 ]
 

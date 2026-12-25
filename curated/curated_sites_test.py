@@ -73,7 +73,11 @@ class ShippedDataTest(unittest.TestCase):
     def test_the_curated_file_is_valid(self):
         curated = curated_sites.load_curated()
 
-        self.assertGreater(len(curated), 0)
+        self.assertGreaterEqual(len(curated), 22)
+        self.assertEqual(
+            sum(entry["id"].startswith("curated_mexico_") for entry in curated),
+            22,
+        )
         self.assertEqual(curated_sites.validate(curated), [])
 
     def test_the_merge_reads_the_curated_file(self):

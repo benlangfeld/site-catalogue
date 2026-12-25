@@ -16,7 +16,7 @@ notice (`metadata.notice` and `metadata.sources`).
 
 ## Sources on their own terms
 
-Four sources allow reuse only on their own terms. Their records ship in
+Five sources allow reuse only on their own terms. Their records ship in
 `site_catalogue.json`, marked with their source, but they are **not part of
 the ODbL database** and are left out of `site_catalogue_open.json`:
 
@@ -26,6 +26,7 @@ the ODbL database** and are left out of `site_catalogue_open.json`:
 | North Carolina Artificial Reef Guide | Non-commercial use, unaltered, citing the N.C. Division of Marine Fisheries |
 | Texas artificial reefs | Non-commercial use with credit: "Information courtesy Texas Parks and Wildlife Department © 2022"; not to be sold |
 | Hawaii artificial reefs | Not for commercial purposes |
+| OpenCaves cave information | CC BY-SA 4.0, credit OpenCaves and contributors |
 
 The same applies to their raw snapshots in the `snapshots-YYYY-MM-DD`
 releases: each file's `TERMS.txt` states its terms.

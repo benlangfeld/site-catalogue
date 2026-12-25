@@ -525,6 +525,7 @@ class SourcesTest(unittest.TestCase):
                     "hi_dar",
                     "tpwd",
                     "nc_dmf",
+                    "opencaves",
                     "research",
                 ]
             ),
@@ -533,7 +534,7 @@ class SourcesTest(unittest.TestCase):
     def test_every_own_terms_source_states_its_terms(self):
         self.assertEqual(
             sorted(fmt.OWN_TERMS_SOURCES),
-            ["hi_dar", "nc_dmf", "njdep", "tpwd"],
+            ["hi_dar", "nc_dmf", "njdep", "opencaves", "tpwd"],
         )
         for key, source in fmt.SOURCES.items():
             if key in fmt.OWN_TERMS_SOURCES:
@@ -548,6 +549,10 @@ class SourcesTest(unittest.TestCase):
         self.assertEqual(fmt.SOURCES["ukho"]["licence"], "OGL-UK-3.0")
         self.assertEqual(fmt.SOURCES["nms_ie"]["licence"], "CC-BY-4.0")
         self.assertEqual(fmt.SOURCES["wikidata"]["licence"], "CC0-1.0")
+        self.assertEqual(fmt.SOURCES["opencaves"]["licence"], "CC-BY-SA-4.0")
+        self.assertEqual(
+            fmt.SOURCES["opencaves"]["credit"], "OpenCaves and contributors"
+        )
 
     def test_texas_is_credited_with_the_line_tpwd_asks_for(self):
         # TPWD's copyright policy asks that information reproduced
@@ -693,7 +698,9 @@ class ResearchedTrustTest(unittest.TestCase):
         )
         self.assertNotIn("research", fmt.OWN_TERMS_SOURCES)
         self.assertIn("Submersion site research", fmt.catalogue_notice())
-        self.assertEqual(fmt.RESEARCHED_SOURCES, ("curated", "research"))
+        self.assertEqual(
+            fmt.RESEARCHED_SOURCES, ("curated", "research", "opencaves")
+        )
 
     def _researched(self, **overrides):
         return _record(id="research_id_x", source="research",
