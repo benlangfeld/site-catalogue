@@ -510,14 +510,6 @@ def to_catalogue_record(
     put("hazards", legacy.get("hazards"))
     put("description", legacy.get("description"))
     put("website", normalise_website(legacy.get("website")))
-    put("coordinate_source", normalise_website(legacy.get("coordinate_source")))
-    if legacy.get("coordinates_approximate") is not None:
-        if not isinstance(legacy["coordinates_approximate"], bool):
-            raise ValueError(
-                f"{legacy['id']}: coordinates_approximate must be boolean"
-            )
-        record["coordinates_approximate"] = legacy["coordinates_approximate"]
-    put("coordinates_note", legacy.get("coordinates_note"))
     if kind == "register":
         # A dive site record carries no kind: it is what a record is
         # unless it says otherwise.
@@ -595,19 +587,6 @@ def validate_catalogue(doc: dict) -> list[str]:
         website = record.get("website")
         if website is not None and normalise_website(website) != website:
             problems.append(f"{site_id}: website is not an http(s) address")
-        coordinate_source = record.get("coordinate_source")
-        if coordinate_source is not None and (
-            normalise_website(coordinate_source) != coordinate_source
-        ):
-            problems.append(
-                f"{site_id}: coordinate_source is not an http(s) address"
-            )
-        if "coordinates_approximate" in record and not isinstance(
-            record["coordinates_approximate"], bool
-        ):
-            problems.append(
-                f"{site_id}: coordinates_approximate must be boolean"
-            )
         min_depth = record.get("min_depth_m")
         max_depth = record.get("max_depth_m")
         if min_depth is not None and max_depth is not None and min_depth > max_depth:

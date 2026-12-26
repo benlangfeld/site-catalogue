@@ -225,7 +225,7 @@ class RecordTest(unittest.TestCase):
         self.assertEqual(record["water_type"], "salt")
         self.assertEqual(record["difficulty"], "beginner")
 
-    def test_coordinate_provenance_passes_through(self):
+    def test_coordinate_provenance_fields_are_not_written(self):
         record = fmt.to_catalogue_record(
             {
                 "id": "opencaves_mexico_tak_be_lum",
@@ -242,9 +242,9 @@ class RecordTest(unittest.TestCase):
             country="Mexico",
             trust="researched",
         )
-        self.assertEqual(record["coordinate_source"], "https://example.org/coordinates")
-        self.assertTrue(record["coordinates_approximate"])
-        self.assertEqual(record["coordinates_note"], "Approximate; not GPS verified.")
+        self.assertNotIn("coordinate_source", record)
+        self.assertNotIn("coordinates_approximate", record)
+        self.assertNotIn("coordinates_note", record)
 
 
 class WebsiteTest(unittest.TestCase):

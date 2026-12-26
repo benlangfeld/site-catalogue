@@ -108,15 +108,13 @@ class OpenCavesTest(unittest.TestCase):
         self.assertEqual(rows["opencaves_mexico_dos_ojos_east"]["name"], "Dos Ojos East")
         self.assertEqual(rows["opencaves_mexico_tajma_ha"]["name"], "Taj Mahal")
         self.assertEqual(rows["opencaves_mexico_tak_be_lum"]["name"], "Tak Be Luum")
-        self.assertEqual(
-            rows["opencaves_mexico_tak_be_lum"]["coordinate_source"],
-            "https://reefwander.com/diving/riviera-maya-cenotes/cenote-tak-be-lum/",
+        self.assertIn(
+            "Position is approximate, from Reef Wander; not GPS verified.",
+            rows["opencaves_mexico_tak_be_lum"]["description"],
         )
-        self.assertTrue(rows["opencaves_mexico_tak_be_lum"]["coordinates_approximate"])
-        self.assertEqual(
-            rows["opencaves_mexico_tak_be_lum"]["coordinates_note"],
-            "Approximate coordinates from ReefWander; not GPS verified.",
-        )
+        self.assertNotIn("coordinate_source", rows["opencaves_mexico_tak_be_lum"])
+        self.assertNotIn("coordinates_approximate", rows["opencaves_mexico_tak_be_lum"])
+        self.assertNotIn("coordinates_note", rows["opencaves_mexico_tak_be_lum"])
         self.assertTrue(rows["opencaves_mexico_tajma_ha"]["source_ref"].startswith("https://opencaves.org/caves/"))
 
     def test_invalid_prefix_is_rejected(self):

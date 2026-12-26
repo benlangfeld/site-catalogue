@@ -631,11 +631,8 @@
     "trust": "researched",
     "latitude": 20.3146,
     "longitude": -87.4002,
-    "coordinate_source": "https://reefwander.com/diving/riviera-maya-cenotes/cenote-tak-be-lum/",
-    "coordinates_approximate": true,
-    "coordinates_note": "Approximate coordinates from ReefWander; not GPS verified.",
     "hazards": "Overhead environment; silt can reduce visibility.",
-    "description": "Also known as Tak Be Lum and Taak Be Lu'um."
+    "description": "Also known as Tak Be Lum and Taak Be Lu'um. Position is approximate, from Reef Wander; not GPS verified."
   },
   {
     "id": "opencaves_mexico_vaca_ha",

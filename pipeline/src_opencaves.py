@@ -35,16 +35,6 @@ def load(path: Path = SOURCE_FILE) -> list[dict]:
                 raise ValueError(f"{site_id}: missing {field}")
         if not row["source_ref"].startswith("https://opencaves.org/"):
             raise ValueError(f"{site_id}: source_ref is not an OpenCaves URL")
-        if "coordinate_source" in row and not row["coordinate_source"].startswith(
-            "https://"
-        ):
-            raise ValueError(f"{site_id}: coordinate_source is not an HTTPS URL")
-        if "coordinates_approximate" in row and not isinstance(
-            row["coordinates_approximate"], bool
-        ):
-            raise ValueError(f"{site_id}: coordinates_approximate must be boolean")
-        if row.get("coordinates_approximate") and not row.get("coordinate_source"):
-            raise ValueError(f"{site_id}: approximate coordinates need a source")
         if set(row["types"]) & {"cave", "cavern"}:
             hazards = row.get("hazards")
             if not isinstance(hazards, str) or not hazards.strip():
@@ -79,12 +69,5 @@ def records(rows: list[dict] | None = None) -> tuple[list[dict], collections.Cou
         )
         record["country_hint"] = row.get("country_code")
         record["difficulty"] = row.get("difficulty")
-        for field in (
-            "coordinate_source",
-            "coordinates_approximate",
-            "coordinates_note",
-        ):
-            if field in row:
-                record[field] = row[field]
         formed.append(record)
     return formed, collections.Counter()
