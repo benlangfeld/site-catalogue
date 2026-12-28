@@ -26,7 +26,7 @@ the ODbL database** and are left out of `site_catalogue_open.json`:
 | North Carolina Artificial Reef Guide | Non-commercial use, unaltered, citing the N.C. Division of Marine Fisheries |
 | Texas artificial reefs | Non-commercial use with credit: "Information courtesy Texas Parks and Wildlife Department © 2022"; not to be sold |
 | Hawaii artificial reefs | Not for commercial purposes |
-| OpenCaves cave information | CC BY-SA 4.0, credit OpenCaves and contributors |
+| OpenCaves cave information | CC BY-SA 4.0, credit OpenCaves and contributors. These records are a selection and have been changed: site types, hazard notes and descriptions were added or reworded. |
 
 Tak Be Luum's name and cave page come from OpenCaves. Its catalogue position is
 separately attributed to [ReefWander](https://reefwander.com/diving/riviera-maya-cenotes/cenote-tak-be-lum/),
