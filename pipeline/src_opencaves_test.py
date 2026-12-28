@@ -108,6 +108,8 @@ class OpenCavesTest(unittest.TestCase):
         self.assertEqual(rows["opencaves_mexico_dos_ojos_east"]["name"], "Dos Ojos East")
         self.assertEqual(rows["opencaves_mexico_tajma_ha"]["name"], "Taj Mahal")
         self.assertEqual(rows["opencaves_mexico_tak_be_lum"]["name"], "Tak Be Luum")
+        self.assertEqual(rows["opencaves_mexico_tak_be_lum"]["latitude"], 20.31438)
+        self.assertEqual(rows["opencaves_mexico_tak_be_lum"]["longitude"], -87.40024)
         self.assertEqual(
             rows["opencaves_mexico_tak_be_lum"]["description"],
             "Also known as Tak Be Lum and Taak Be Lu'um.",
