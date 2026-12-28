@@ -172,8 +172,7 @@ SOURCES = {
             "Available under CC BY-SA 4.0; credit OpenCaves and "
             "contributors. These records are a selection and have been "
             "changed: site types, hazard notes and descriptions were added "
-            "or reworded. Tak Be Luum's approximate coordinates are "
-            "separately attributed to ReefWander and are not GPS verified."
+            "or reworded."
         ),
     },
 }
